@@ -1,0 +1,4 @@
+These {n} images come from a car's {view} camera, in time order, about 2 seconds apart, covering about 20 seconds of
+driving. Describe the scene in one short line of comma-separated tags, the way a dataset annotator would: time of day
+and weather, the type of road or place, what our car does, and the notable road users, objects or events. Mention
+only what you can see. Answer with the line only.

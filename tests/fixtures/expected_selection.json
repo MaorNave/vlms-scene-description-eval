@@ -1,0 +1,1317 @@
+{
+ "rule": {
+  "frame_path": "10 nested keyframes: the 5 at about 2, 6, 10, 14, 18 s plus one about 2 s before each",
+  "clip_path": "20 keyframes evenly spaced over the scene (about 1 s apart)",
+  "camera": "front-3 cameras; most distinct salient classes over the 10 frames; tie: most (class, visibility bin) cells; tie: CAM_FRONT",
+  "dev_frames": "format-only prompt checks: one keyframe per scene in 5 scenes (2 at night), in neither the frame set nor the clip"
+ },
+ "scenes": {
+  "scene-0061": {
+   "camera": "CAM_FRONT",
+   "frames": [
+    {
+     "sample_token": "ca9a282c9e77460f8360f564131a8af5",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "c923fe08b2ff4e27975d2bf30934383b",
+     "t_sec": 2.0
+    },
+    {
+     "sample_token": "be99ffc878b24aca8956bbb4e0f97d0c",
+     "t_sec": 4.0
+    },
+    {
+     "sample_token": "bc3c8a953f6b4dcdb77b521d89f3d9d5",
+     "t_sec": 6.0
+    },
+    {
+     "sample_token": "88449a5cb1644a199c1c11f6ac034867",
+     "t_sec": 8.0
+    },
+    {
+     "sample_token": "c844bf5a9f2243ff8f4bf2c85fe218ff",
+     "t_sec": 10.1
+    },
+    {
+     "sample_token": "4711bcd34644420da8bc77163431888e",
+     "t_sec": 11.5
+    },
+    {
+     "sample_token": "a7acb150914b40bdad9a2dc4e657cbf9",
+     "t_sec": 13.6
+    },
+    {
+     "sample_token": "5fda58ee3ae44ab9b4bbac7a2de66c27",
+     "t_sec": 15.5
+    },
+    {
+     "sample_token": "aa581aac963a4fad848ac11fe66e8637",
+     "t_sec": 17.5
+    }
+   ],
+   "clip": [
+    {
+     "sample_token": "ca9a282c9e77460f8360f564131a8af5",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "356d81f38dd9473ba590f39e266f54e5",
+     "t_sec": 1.1
+    },
+    {
+     "sample_token": "c923fe08b2ff4e27975d2bf30934383b",
+     "t_sec": 2.0
+    },
+    {
+     "sample_token": "4f545737bf3347fbbc9af60b0be9a963",
+     "t_sec": 3.0
+    },
+    {
+     "sample_token": "be99ffc878b24aca8956bbb4e0f97d0c",
+     "t_sec": 4.0
+    },
+    {
+     "sample_token": "023c4df2d451409881d8e6ea82f14704",
+     "t_sec": 5.0
+    },
+    {
+     "sample_token": "bc3c8a953f6b4dcdb77b521d89f3d9d5",
+     "t_sec": 6.0
+    },
+    {
+     "sample_token": "2afb9d32310e4546a71cbe432911eca2",
+     "t_sec": 7.0
+    },
+    {
+     "sample_token": "88449a5cb1644a199c1c11f6ac034867",
+     "t_sec": 8.0
+    },
+    {
+     "sample_token": "bf2938e43c6f487497cda76b51bfc406",
+     "t_sec": 9.1
+    },
+    {
+     "sample_token": "c844bf5a9f2243ff8f4bf2c85fe218ff",
+     "t_sec": 10.1
+    },
+    {
+     "sample_token": "965f6af5a92449348409029a5f048a38",
+     "t_sec": 11.0
+    },
+    {
+     "sample_token": "a34fabc7aa674713b71f98ec541eb2d4",
+     "t_sec": 12.0
+    },
+    {
+     "sample_token": "4246e57f018745c9b2bc68feb3d71b58",
+     "t_sec": 13.1
+    },
+    {
+     "sample_token": "0cd661df01aa40c3bb3a773ba86f753a",
+     "t_sec": 14.1
+    },
+    {
+     "sample_token": "eef55c3b48f34d949959b45130ee293a",
+     "t_sec": 15.0
+    },
+    {
+     "sample_token": "919e3c4cec934168a3152077a9adcbea",
+     "t_sec": 16.0
+    },
+    {
+     "sample_token": "6aa6fa91e0d1492e812eb7e57c47df6e",
+     "t_sec": 17.0
+    },
+    {
+     "sample_token": "67e5f88901214f3aa03d68e028185e22",
+     "t_sec": 18.0
+    },
+    {
+     "sample_token": "ed5fc18c31904f96a8f0dbb99ff069c0",
+     "t_sec": 19.1
+    }
+   ]
+  },
+  "scene-0103": {
+   "camera": "CAM_FRONT",
+   "frames": [
+    {
+     "sample_token": "3e8750f331d7499e9b5123e9eb70f2e2",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "747aa46b9a4641fe90db05d97db2acea",
+     "t_sec": 2.0
+    },
+    {
+     "sample_token": "fa65a298c01f44e7a182bbf9e5fe3697",
+     "t_sec": 4.0
+    },
+    {
+     "sample_token": "0d0700a2284e477db876c3ee1d864668",
+     "t_sec": 6.0
+    },
+    {
+     "sample_token": "0a0d6b8c2e884134a3b48df43d54c36a",
+     "t_sec": 7.9
+    },
+    {
+     "sample_token": "5b03af7a953245b5a3b23191ed4da62a",
+     "t_sec": 9.9
+    },
+    {
+     "sample_token": "0af0feb5b1394b928dd13d648de898f5",
+     "t_sec": 11.9
+    },
+    {
+     "sample_token": "4cf5d6c3f6ab42aab23f67b5a9782d1a",
+     "t_sec": 13.8
+    },
+    {
+     "sample_token": "ce94ef7a0522468e81c0e2b3a2f1e12d",
+     "t_sec": 15.9
+    },
+    {
+     "sample_token": "b9ea04a6121d4a8bb00199b885aa5ef0",
+     "t_sec": 17.9
+    }
+   ],
+   "clip": [
+    {
+     "sample_token": "3e8750f331d7499e9b5123e9eb70f2e2",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "c5f58c19249d4137ae063b0e9ecd8b8e",
+     "t_sec": 1.0
+    },
+    {
+     "sample_token": "747aa46b9a4641fe90db05d97db2acea",
+     "t_sec": 2.0
+    },
+    {
+     "sample_token": "6832e717621341568c759151b5974512",
+     "t_sec": 3.0
+    },
+    {
+     "sample_token": "fa65a298c01f44e7a182bbf9e5fe3697",
+     "t_sec": 4.0
+    },
+    {
+     "sample_token": "b6b0d9f2f2e14a3aaa2c8aedeb1edb69",
+     "t_sec": 5.0
+    },
+    {
+     "sample_token": "0d0700a2284e477db876c3ee1d864668",
+     "t_sec": 6.0
+    },
+    {
+     "sample_token": "f753d3f87e5b40af87ff2cbf7c8e7082",
+     "t_sec": 6.9
+    },
+    {
+     "sample_token": "0a0d6b8c2e884134a3b48df43d54c36a",
+     "t_sec": 7.9
+    },
+    {
+     "sample_token": "fdc39b23ab4242eda6ec5e1e6574fe33",
+     "t_sec": 8.8
+    },
+    {
+     "sample_token": "d0ecf474e0e64950aa265cd44b9c9d75",
+     "t_sec": 10.4
+    },
+    {
+     "sample_token": "6bfd42cf0aba4f1a94ec11fa43e2dd92",
+     "t_sec": 11.4
+    },
+    {
+     "sample_token": "61d9340c5ad8418dafe7a4af1b96e6b9",
+     "t_sec": 12.4
+    },
+    {
+     "sample_token": "cc57c1ea80fe46a7abddfdb15654c872",
+     "t_sec": 13.4
+    },
+    {
+     "sample_token": "6d9984d09d52479e837da2fd09e192cc",
+     "t_sec": 14.4
+    },
+    {
+     "sample_token": "6402fd1ffaf041d0b9162bd92a7ba0a2",
+     "t_sec": 15.4
+    },
+    {
+     "sample_token": "9fcdc52b791045e99c623c5fc643331f",
+     "t_sec": 16.4
+    },
+    {
+     "sample_token": "a771effa2a2648d78096c3e92b95b129",
+     "t_sec": 17.5
+    },
+    {
+     "sample_token": "87e772078a494d42bd34cd16172808bc",
+     "t_sec": 18.4
+    },
+    {
+     "sample_token": "281b92269fd648d4b52d06ac06ca6d65",
+     "t_sec": 19.4
+    }
+   ]
+  },
+  "scene-0553": {
+   "camera": "CAM_FRONT",
+   "frames": [
+    {
+     "sample_token": "8687ba92abd3406aa797115b874ebeba",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "2021b6b367984ad7b18464a550d0ae8d",
+     "t_sec": 2.0
+    },
+    {
+     "sample_token": "6dabc0fb1df045558f802246dd186b3f",
+     "t_sec": 4.0
+    },
+    {
+     "sample_token": "dde297c8e12f44c4bc2f2c80e49d2b5a",
+     "t_sec": 6.0
+    },
+    {
+     "sample_token": "05bc09f952ab4cf8b754405f20d503c5",
+     "t_sec": 7.9
+    },
+    {
+     "sample_token": "ecd49e3c38624c77b8aac8df445d49ba",
+     "t_sec": 9.9
+    },
+    {
+     "sample_token": "313a60afcab5481a94a4815e0d1a6496",
+     "t_sec": 12.3
+    },
+    {
+     "sample_token": "3a064c48e47b489a8b442b8081f877b6",
+     "t_sec": 14.3
+    },
+    {
+     "sample_token": "4d7cf1ad5f9c4842bb6f135e058deed4",
+     "t_sec": 16.3
+    },
+    {
+     "sample_token": "6f114ec641f8426399b69e844c0dfd62",
+     "t_sec": 18.4
+    }
+   ],
+   "clip": [
+    {
+     "sample_token": "8687ba92abd3406aa797115b874ebeba",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "e9a1c915c0d641d0b0a3019112a1ee90",
+     "t_sec": 1.0
+    },
+    {
+     "sample_token": "2021b6b367984ad7b18464a550d0ae8d",
+     "t_sec": 2.0
+    },
+    {
+     "sample_token": "dc03fe4e0a374592af7701c66d5276c4",
+     "t_sec": 3.0
+    },
+    {
+     "sample_token": "6dabc0fb1df045558f802246dd186b3f",
+     "t_sec": 4.0
+    },
+    {
+     "sample_token": "b8766f4291d5449d95bab459ca724ad8",
+     "t_sec": 5.5
+    },
+    {
+     "sample_token": "a0462df7186d4ca99ef58f455d53a42c",
+     "t_sec": 6.5
+    },
+    {
+     "sample_token": "3ffc4360d1084e6eae5067e87d79503f",
+     "t_sec": 7.4
+    },
+    {
+     "sample_token": "a860c02c06e54d9dbe83ce7b694f6c17",
+     "t_sec": 8.4
+    },
+    {
+     "sample_token": "4ae9c033164e4e01a0392672686d095c",
+     "t_sec": 9.4
+    },
+    {
+     "sample_token": "ac452a60e8b34a7080c938c904b23057",
+     "t_sec": 10.4
+    },
+    {
+     "sample_token": "c4f9b75136384ec4a76c4adfc28b4259",
+     "t_sec": 11.4
+    },
+    {
+     "sample_token": "313a60afcab5481a94a4815e0d1a6496",
+     "t_sec": 12.3
+    },
+    {
+     "sample_token": "59bd7a9fae8a45bcb76f1847cf09e000",
+     "t_sec": 13.3
+    },
+    {
+     "sample_token": "3a064c48e47b489a8b442b8081f877b6",
+     "t_sec": 14.3
+    },
+    {
+     "sample_token": "32e2619879854a83953c08ec8557f3bb",
+     "t_sec": 15.8
+    },
+    {
+     "sample_token": "c143943fd6e246448eab88ce1a0aeda9",
+     "t_sec": 16.8
+    },
+    {
+     "sample_token": "a5f101af325144bd8b8f67694766e255",
+     "t_sec": 17.9
+    },
+    {
+     "sample_token": "ed5b84e7ea6f434e99d7816b37d15f2f",
+     "t_sec": 18.9
+    },
+    {
+     "sample_token": "dcbe451d383e450786aaad04ab9d3790",
+     "t_sec": 19.9
+    }
+   ]
+  },
+  "scene-0655": {
+   "camera": "CAM_FRONT",
+   "frames": [
+    {
+     "sample_token": "5991fad3280c4f84b331536c32001a04",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "6af01b48aec7475eac1f8e9add0276ff",
+     "t_sec": 2.0
+    },
+    {
+     "sample_token": "79937d5eae1d450499677a0dcffa210c",
+     "t_sec": 3.8
+    },
+    {
+     "sample_token": "39bc0a6b3692446d8ba3bde3d6a0774e",
+     "t_sec": 5.8
+    },
+    {
+     "sample_token": "447c96d132e9494e8b03050e8dcae124",
+     "t_sec": 7.7
+    },
+    {
+     "sample_token": "0d7263a5b8264cad996582d6219ef1f2",
+     "t_sec": 9.8
+    },
+    {
+     "sample_token": "0402e40724984f3b833496067d46c771",
+     "t_sec": 12.3
+    },
+    {
+     "sample_token": "ff007cb7b78443e6887401d694f0d369",
+     "t_sec": 14.3
+    },
+    {
+     "sample_token": "521cde13efcc4f7cb5f93db99cce30f4",
+     "t_sec": 16.3
+    },
+    {
+     "sample_token": "ed1eee39e3dd4c30a3d932e3ceaa92c2",
+     "t_sec": 18.3
+    }
+   ],
+   "clip": [
+    {
+     "sample_token": "5991fad3280c4f84b331536c32001a04",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "8057958576034e51bac9bdc5740128d5",
+     "t_sec": 1.1
+    },
+    {
+     "sample_token": "6af01b48aec7475eac1f8e9add0276ff",
+     "t_sec": 2.0
+    },
+    {
+     "sample_token": "5f6cc6483988439a824cec99e28bb5b9",
+     "t_sec": 2.8
+    },
+    {
+     "sample_token": "79937d5eae1d450499677a0dcffa210c",
+     "t_sec": 3.8
+    },
+    {
+     "sample_token": "9768a199e4884a0db50d015703efe969",
+     "t_sec": 5.3
+    },
+    {
+     "sample_token": "f6ef25ab02c0483b9df411ed84873f41",
+     "t_sec": 6.3
+    },
+    {
+     "sample_token": "0fa505e5dd804d3b9f9f076d23b28d6d",
+     "t_sec": 7.2
+    },
+    {
+     "sample_token": "baaa60749cd04db7952fd8f4ef8ac837",
+     "t_sec": 8.2
+    },
+    {
+     "sample_token": "252b65dd79ce4712af1b898b64ea3b98",
+     "t_sec": 9.2
+    },
+    {
+     "sample_token": "8017a35b9b5e476289a89bd098a4a1d1",
+     "t_sec": 10.3
+    },
+    {
+     "sample_token": "5f3fc3c1d08b47cabc1bbca600abbfa8",
+     "t_sec": 11.3
+    },
+    {
+     "sample_token": "0402e40724984f3b833496067d46c771",
+     "t_sec": 12.3
+    },
+    {
+     "sample_token": "ba2491f55619445e9d2e472f39f3b01b",
+     "t_sec": 13.3
+    },
+    {
+     "sample_token": "ff007cb7b78443e6887401d694f0d369",
+     "t_sec": 14.3
+    },
+    {
+     "sample_token": "9a0a16d628ae41d1ab25c9cdfc66d6a1",
+     "t_sec": 15.8
+    },
+    {
+     "sample_token": "96d915e8b7e44bacba3c78e76a924e5c",
+     "t_sec": 16.8
+    },
+    {
+     "sample_token": "c5a8f6d7a0fe4858b318aeac2524098f",
+     "t_sec": 17.7
+    },
+    {
+     "sample_token": "728e3e32df3c413389cb7e233de96ac4",
+     "t_sec": 18.8
+    },
+    {
+     "sample_token": "35833ae5808e4ef186d1fdebac3d9cf6",
+     "t_sec": 19.8
+    }
+   ]
+  },
+  "scene-0757": {
+   "camera": "CAM_FRONT_RIGHT",
+   "frames": [
+    {
+     "sample_token": "cd9964f8c3d34383b16e9c2997de1ed0",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "ebce5a3b3484446580028d6538e69a81",
+     "t_sec": 1.9
+    },
+    {
+     "sample_token": "e122a34ec57c4edf8311b40c3f85f863",
+     "t_sec": 3.8
+    },
+    {
+     "sample_token": "3d9b4a27209e4624b491f48144be21d6",
+     "t_sec": 5.8
+    },
+    {
+     "sample_token": "8b6d496ed9d84469b75836ca1c56959f",
+     "t_sec": 7.8
+    },
+    {
+     "sample_token": "73e2b7fb98ef41aface277a968d65941",
+     "t_sec": 9.8
+    },
+    {
+     "sample_token": "c15f8261acfd4013a735798770fad71a",
+     "t_sec": 12.3
+    },
+    {
+     "sample_token": "9ecb1b79dbe140ca860efc4adebe854b",
+     "t_sec": 14.3
+    },
+    {
+     "sample_token": "73ccc9c10a3547849b8ff130d50bac98",
+     "t_sec": 16.3
+    },
+    {
+     "sample_token": "ca0a3858c31e4281866e2b2a7f7c0db0",
+     "t_sec": 18.3
+    }
+   ],
+   "clip": [
+    {
+     "sample_token": "cd9964f8c3d34383b16e9c2997de1ed0",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "4a61e56dd1ee4c159cc595b52aa2a254",
+     "t_sec": 1.0
+    },
+    {
+     "sample_token": "ebce5a3b3484446580028d6538e69a81",
+     "t_sec": 1.9
+    },
+    {
+     "sample_token": "407969e29bf741f184bf8405af03588e",
+     "t_sec": 2.8
+    },
+    {
+     "sample_token": "e122a34ec57c4edf8311b40c3f85f863",
+     "t_sec": 3.8
+    },
+    {
+     "sample_token": "0307afa1ec7e48ce90295acabf8cb6dd",
+     "t_sec": 5.3
+    },
+    {
+     "sample_token": "73eb876167f4419a9a6ec1a601abdcaf",
+     "t_sec": 6.3
+    },
+    {
+     "sample_token": "7ae00681137b40f5bd7bef3823a82ee2",
+     "t_sec": 7.3
+    },
+    {
+     "sample_token": "a9def8f915cf4bfe9c74b864384ec6c7",
+     "t_sec": 8.3
+    },
+    {
+     "sample_token": "286532245ff646a9915070c8b402e487",
+     "t_sec": 9.3
+    },
+    {
+     "sample_token": "c537fef0b4b241df92f44daa976fe5b3",
+     "t_sec": 10.3
+    },
+    {
+     "sample_token": "00889f8a9549450aa2f32cf310a3e305",
+     "t_sec": 11.3
+    },
+    {
+     "sample_token": "c15f8261acfd4013a735798770fad71a",
+     "t_sec": 12.3
+    },
+    {
+     "sample_token": "a5addc41b07842768a2183abdd01cff8",
+     "t_sec": 13.3
+    },
+    {
+     "sample_token": "9ecb1b79dbe140ca860efc4adebe854b",
+     "t_sec": 14.3
+    },
+    {
+     "sample_token": "af8c2d8187aa463eab3cccbd6abc1573",
+     "t_sec": 15.8
+    },
+    {
+     "sample_token": "e3bcde4a06124931a097ef2a211aaaef",
+     "t_sec": 16.8
+    },
+    {
+     "sample_token": "1b90013f0287408f9371729424c93892",
+     "t_sec": 17.8
+    },
+    {
+     "sample_token": "2c3e2cfc699f4ca78cc77dc3161d1763",
+     "t_sec": 18.8
+    },
+    {
+     "sample_token": "8fe9664cec514a58b1184c4fcefda6b5",
+     "t_sec": 19.8
+    }
+   ]
+  },
+  "scene-0796": {
+   "camera": "CAM_FRONT_RIGHT",
+   "frames": [
+    {
+     "sample_token": "c1676a2feac74eee8aa38ca3901787d6",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "092051710b7b4d9294e98dcb3f0f7be1",
+     "t_sec": 2.1
+    },
+    {
+     "sample_token": "fe2a163b8948451b95fa48e21e1988ce",
+     "t_sec": 4.1
+    },
+    {
+     "sample_token": "7fd597745c26471ab336b3dd41a5f6dc",
+     "t_sec": 6.1
+    },
+    {
+     "sample_token": "639a4120779f44bb9cf41be3e8612e36",
+     "t_sec": 8.1
+    },
+    {
+     "sample_token": "4ee219c4638949de9d994bc792fd0a69",
+     "t_sec": 10.1
+    },
+    {
+     "sample_token": "7df1288fed8a403b8e7a35112b392d7c",
+     "t_sec": 12.1
+    },
+    {
+     "sample_token": "59b32981037042eda1fed3c1026fbaba",
+     "t_sec": 14.1
+    },
+    {
+     "sample_token": "b422bd971acf483592e367c2c5057a60",
+     "t_sec": 16.1
+    },
+    {
+     "sample_token": "9966278ad296494598a9e5fba07926e0",
+     "t_sec": 18.1
+    }
+   ],
+   "clip": [
+    {
+     "sample_token": "c1676a2feac74eee8aa38ca3901787d6",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "6d5d0e60cbf4429d8b6cfa055924e5ca",
+     "t_sec": 1.1
+    },
+    {
+     "sample_token": "092051710b7b4d9294e98dcb3f0f7be1",
+     "t_sec": 2.1
+    },
+    {
+     "sample_token": "dca2cc206bb34bc197ae8ebdaed22f35",
+     "t_sec": 3.1
+    },
+    {
+     "sample_token": "fe2a163b8948451b95fa48e21e1988ce",
+     "t_sec": 4.1
+    },
+    {
+     "sample_token": "f218a2b4fa6941f7ac3798adc72126e8",
+     "t_sec": 5.1
+    },
+    {
+     "sample_token": "7fd597745c26471ab336b3dd41a5f6dc",
+     "t_sec": 6.1
+    },
+    {
+     "sample_token": "312cd4d3bef1476a9211d3dab50dd0b7",
+     "t_sec": 7.1
+    },
+    {
+     "sample_token": "639a4120779f44bb9cf41be3e8612e36",
+     "t_sec": 8.1
+    },
+    {
+     "sample_token": "0106a9b8e65f4ad1867b44591aeed8b0",
+     "t_sec": 9.1
+    },
+    {
+     "sample_token": "ac9af15d1aba4f5786877dde9f0b1c93",
+     "t_sec": 10.6
+    },
+    {
+     "sample_token": "f1fd429830e3437db4ba03ba851f0015",
+     "t_sec": 11.6
+    },
+    {
+     "sample_token": "264c5f3a04744d53a72fd07c1bb6a724",
+     "t_sec": 12.6
+    },
+    {
+     "sample_token": "269ccf1fe399403c914e1f649d2a8ca2",
+     "t_sec": 13.6
+    },
+    {
+     "sample_token": "1dba6570f0774b5cb87de6694bb338c0",
+     "t_sec": 14.6
+    },
+    {
+     "sample_token": "be1494c7762c43ca88010f366997a586",
+     "t_sec": 15.6
+    },
+    {
+     "sample_token": "fa51f1910942494cbe396640010fea64",
+     "t_sec": 16.6
+    },
+    {
+     "sample_token": "78e778e7e6c84dc59c0436a4d6ff5032",
+     "t_sec": 17.6
+    },
+    {
+     "sample_token": "225aa2795d63442ebc496cd0c49d3bdb",
+     "t_sec": 18.6
+    },
+    {
+     "sample_token": "63c24b51feb94f14bec29022dae4975d",
+     "t_sec": 19.6
+    }
+   ]
+  },
+  "scene-0916": {
+   "camera": "CAM_FRONT_LEFT",
+   "frames": [
+    {
+     "sample_token": "b5989651183643369174912bc5641d3b",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "ac8b4d49731d43289579f014cb7c97ef",
+     "t_sec": 1.9
+    },
+    {
+     "sample_token": "5b7cb170eee6468aa1fdbd3abcf63c5a",
+     "t_sec": 3.9
+    },
+    {
+     "sample_token": "372725a4b00e49c78d6d0b1c4a38b6e0",
+     "t_sec": 5.9
+    },
+    {
+     "sample_token": "a19a80c905674faab7203a3a4e0f5246",
+     "t_sec": 7.9
+    },
+    {
+     "sample_token": "6ff9723a60bf4e14b328b3b19f04dc32",
+     "t_sec": 9.9
+    },
+    {
+     "sample_token": "44237858a539457da65822bfcf58c414",
+     "t_sec": 12.4
+    },
+    {
+     "sample_token": "e00dc15130dc44e796687baadd076ae4",
+     "t_sec": 14.4
+    },
+    {
+     "sample_token": "841dd6709e9b4d7c9d6bf888f1fe6d7e",
+     "t_sec": 16.4
+    },
+    {
+     "sample_token": "cb4e6195faad467094fbd4d0a9e960e9",
+     "t_sec": 18.4
+    }
+   ],
+   "clip": [
+    {
+     "sample_token": "b5989651183643369174912bc5641d3b",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "07fad91090c746ccaa1b2bdb55329e20",
+     "t_sec": 1.0
+    },
+    {
+     "sample_token": "ac8b4d49731d43289579f014cb7c97ef",
+     "t_sec": 1.9
+    },
+    {
+     "sample_token": "edba7d0cf1c64d2a9c8a5ebddab507a9",
+     "t_sec": 2.9
+    },
+    {
+     "sample_token": "5b7cb170eee6468aa1fdbd3abcf63c5a",
+     "t_sec": 3.9
+    },
+    {
+     "sample_token": "858a1ece22cf45d9bc71e42336604b78",
+     "t_sec": 5.4
+    },
+    {
+     "sample_token": "61a7bd24f88a46c2963280d8b13ac675",
+     "t_sec": 6.4
+    },
+    {
+     "sample_token": "b1303058fa624645b753d7283d70de45",
+     "t_sec": 7.4
+    },
+    {
+     "sample_token": "b6c420c3a5bd4a219b1cb82ee5ea0aa7",
+     "t_sec": 8.4
+    },
+    {
+     "sample_token": "e174cb43655f49dab7ffa27b973670e3",
+     "t_sec": 9.4
+    },
+    {
+     "sample_token": "06be0e3b665c44fa8d17d9f4770bdf9c",
+     "t_sec": 10.4
+    },
+    {
+     "sample_token": "8573a885a7cb41d185c05029eeb9a54e",
+     "t_sec": 11.4
+    },
+    {
+     "sample_token": "44237858a539457da65822bfcf58c414",
+     "t_sec": 12.4
+    },
+    {
+     "sample_token": "7bebe3c9be714f02837f8617c56df122",
+     "t_sec": 13.4
+    },
+    {
+     "sample_token": "e00dc15130dc44e796687baadd076ae4",
+     "t_sec": 14.4
+    },
+    {
+     "sample_token": "8e352d4a6c6f40c8ad4f10a3d2c3f158",
+     "t_sec": 15.9
+    },
+    {
+     "sample_token": "e54b784a608644a2804fcf800c7499f7",
+     "t_sec": 16.9
+    },
+    {
+     "sample_token": "e6e877f31dd447199b56cae07f86daad",
+     "t_sec": 17.9
+    },
+    {
+     "sample_token": "7f594234e8034228b1a7d727f1981e09",
+     "t_sec": 18.9
+    },
+    {
+     "sample_token": "b4ff30109dd14c89b24789dc5713cf8c",
+     "t_sec": 19.9
+    }
+   ]
+  },
+  "scene-1077": {
+   "camera": "CAM_FRONT",
+   "frames": [
+    {
+     "sample_token": "5998b71b64c146769bde1d5430741381",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "a63038dfb41843eb8a14485d90c2fa35",
+     "t_sec": 2.0
+    },
+    {
+     "sample_token": "1ddf7a48af3d43be8763f154974f09ce",
+     "t_sec": 4.0
+    },
+    {
+     "sample_token": "385d542a35384181bc1e69cfd2df0664",
+     "t_sec": 6.0
+    },
+    {
+     "sample_token": "2e96e4ef43624c3d9ae8fd5526444fa8",
+     "t_sec": 8.0
+    },
+    {
+     "sample_token": "083240c8c70b44e4ac6fc7f267b1518f",
+     "t_sec": 10.0
+    },
+    {
+     "sample_token": "7ca3502caf394d6d9c0a80b822b3ff48",
+     "t_sec": 12.5
+    },
+    {
+     "sample_token": "e10f8dcb73e646af840d9955a70a63d5",
+     "t_sec": 14.4
+    },
+    {
+     "sample_token": "1923316323b44b86b3389178fb026db6",
+     "t_sec": 16.5
+    },
+    {
+     "sample_token": "a401b5ee030547ab8678a563f13b4731",
+     "t_sec": 18.5
+    }
+   ],
+   "clip": [
+    {
+     "sample_token": "5998b71b64c146769bde1d5430741381",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "e8b1863300964b2481fee312496d06d8",
+     "t_sec": 1.0
+    },
+    {
+     "sample_token": "a63038dfb41843eb8a14485d90c2fa35",
+     "t_sec": 2.0
+    },
+    {
+     "sample_token": "4cd162f9083b47d0acd83129a6539c01",
+     "t_sec": 3.0
+    },
+    {
+     "sample_token": "1ddf7a48af3d43be8763f154974f09ce",
+     "t_sec": 4.0
+    },
+    {
+     "sample_token": "ca6000b81f2b4b598502b1e93e334a1d",
+     "t_sec": 5.5
+    },
+    {
+     "sample_token": "8c8755ebb0bf4c519416323acad6cea1",
+     "t_sec": 6.5
+    },
+    {
+     "sample_token": "7f49d07afdf64212a4eea699cb5ab17c",
+     "t_sec": 7.5
+    },
+    {
+     "sample_token": "7f87e737dad642d9aff78a7fe12ce194",
+     "t_sec": 8.5
+    },
+    {
+     "sample_token": "6d1d793b68b24165be5755a54054c82a",
+     "t_sec": 9.5
+    },
+    {
+     "sample_token": "db0173c29e1e43d1b5535f48e541efdf",
+     "t_sec": 10.5
+    },
+    {
+     "sample_token": "f2d48fe35d5646659dc339e1d36886f9",
+     "t_sec": 11.5
+    },
+    {
+     "sample_token": "7ca3502caf394d6d9c0a80b822b3ff48",
+     "t_sec": 12.5
+    },
+    {
+     "sample_token": "29796060110c4163b07f06eff4af0753",
+     "t_sec": 13.5
+    },
+    {
+     "sample_token": "e10f8dcb73e646af840d9955a70a63d5",
+     "t_sec": 14.4
+    },
+    {
+     "sample_token": "92594549844e4f7da7a0e73e92945b2b",
+     "t_sec": 16.0
+    },
+    {
+     "sample_token": "05e993bd780241aabaa30dd2a0473286",
+     "t_sec": 17.0
+    },
+    {
+     "sample_token": "c69f16f8568a4479ab2f200c802309d9",
+     "t_sec": 18.0
+    },
+    {
+     "sample_token": "cc0342fe162348dc9445493aab4b463e",
+     "t_sec": 19.0
+    },
+    {
+     "sample_token": "ee9b3f38dadd40588f43ba590c4751b9",
+     "t_sec": 20.0
+    }
+   ]
+  },
+  "scene-1094": {
+   "camera": "CAM_FRONT",
+   "frames": [
+    {
+     "sample_token": "e6b0b282aa174a978272dc2d0a89d560",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "1e0d1b76ea134c7db0592c4510f5e737",
+     "t_sec": 2.0
+    },
+    {
+     "sample_token": "07c29094cb6144aa889c16c52f762d79",
+     "t_sec": 4.0
+    },
+    {
+     "sample_token": "0915646e387b484785ae2b847ffdee2f",
+     "t_sec": 6.0
+    },
+    {
+     "sample_token": "07175443e8444b8c8c4802fd004e33c1",
+     "t_sec": 8.0
+    },
+    {
+     "sample_token": "0e837c21890a4515874247ceb3dbf5c3",
+     "t_sec": 10.0
+    },
+    {
+     "sample_token": "a84f43c4ef52461d940a6c7d0768b86f",
+     "t_sec": 12.0
+    },
+    {
+     "sample_token": "49dfd2f2fef447cc9b8dec3e17c1c919",
+     "t_sec": 14.0
+    },
+    {
+     "sample_token": "3f2ddc9476eb475b8c46f777f508cedb",
+     "t_sec": 16.0
+    },
+    {
+     "sample_token": "fe40762a54e1414da73de751877ad576",
+     "t_sec": 18.0
+    }
+   ],
+   "clip": [
+    {
+     "sample_token": "e6b0b282aa174a978272dc2d0a89d560",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "77fc24547ab34182a945eecb825b6576",
+     "t_sec": 1.0
+    },
+    {
+     "sample_token": "1e0d1b76ea134c7db0592c4510f5e737",
+     "t_sec": 2.0
+    },
+    {
+     "sample_token": "3b594831ff7f4e27a9889c7b7d0d8e92",
+     "t_sec": 3.0
+    },
+    {
+     "sample_token": "07c29094cb6144aa889c16c52f762d79",
+     "t_sec": 4.0
+    },
+    {
+     "sample_token": "d1136fce62f14400a069613e274f46f7",
+     "t_sec": 5.0
+    },
+    {
+     "sample_token": "0915646e387b484785ae2b847ffdee2f",
+     "t_sec": 6.0
+    },
+    {
+     "sample_token": "9c7c7d5d109c40fcaecd3c422d37b4f6",
+     "t_sec": 7.0
+    },
+    {
+     "sample_token": "07175443e8444b8c8c4802fd004e33c1",
+     "t_sec": 8.0
+    },
+    {
+     "sample_token": "3b594af1b130490989536590345c9dc9",
+     "t_sec": 9.0
+    },
+    {
+     "sample_token": "f5f955d2d7594fb4b18ef615b421c98e",
+     "t_sec": 10.5
+    },
+    {
+     "sample_token": "273c930b3f384bd58b2bbae02fe81d1e",
+     "t_sec": 11.5
+    },
+    {
+     "sample_token": "8d7dcd1533704f5882a5afcb65509ed5",
+     "t_sec": 12.5
+    },
+    {
+     "sample_token": "98fa81992fb04e799c329eca220e7164",
+     "t_sec": 13.5
+    },
+    {
+     "sample_token": "c18d3bcc9297454ba52112c079cb756e",
+     "t_sec": 14.5
+    },
+    {
+     "sample_token": "a5c0ec90615e42818962e4e002de0cef",
+     "t_sec": 15.5
+    },
+    {
+     "sample_token": "27749aa3de2545219186c61d4d415e1c",
+     "t_sec": 16.5
+    },
+    {
+     "sample_token": "042f582eb2bb4231910918ba85f390d3",
+     "t_sec": 17.5
+    },
+    {
+     "sample_token": "0ee7e7691e3e4bd88d43150073906a4f",
+     "t_sec": 18.5
+    },
+    {
+     "sample_token": "4e1d1031fe9f45f981a2f598365fc645",
+     "t_sec": 19.5
+    }
+   ]
+  },
+  "scene-1100": {
+   "camera": "CAM_FRONT_RIGHT",
+   "frames": [
+    {
+     "sample_token": "a480496a5988410fbe3d8ed6c84da996",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "c36e8482feb041de9f081e76396cf4fe",
+     "t_sec": 2.0
+    },
+    {
+     "sample_token": "2c77ee386aa0444aaf27140fe6cc8364",
+     "t_sec": 4.0
+    },
+    {
+     "sample_token": "7147d8d1b51b428fb408f34799325111",
+     "t_sec": 5.9
+    },
+    {
+     "sample_token": "25a4a6aa9096458285cba35c950f2717",
+     "t_sec": 8.0
+    },
+    {
+     "sample_token": "134ae8a8f5c340f9894a414fc0966af4",
+     "t_sec": 10.0
+    },
+    {
+     "sample_token": "8e5512a630dc44c08d3e3f692b34f808",
+     "t_sec": 12.0
+    },
+    {
+     "sample_token": "93f4f8ac1145418cadcf14dfd2a9cf78",
+     "t_sec": 14.0
+    },
+    {
+     "sample_token": "9bd27a83e6ee47f9aa372bbe8a8573c8",
+     "t_sec": 16.0
+    },
+    {
+     "sample_token": "d7cb9aa06de1442d8e2a22d562045cb4",
+     "t_sec": 18.0
+    }
+   ],
+   "clip": [
+    {
+     "sample_token": "a480496a5988410fbe3d8ed6c84da996",
+     "t_sec": 0.0
+    },
+    {
+     "sample_token": "61cfc5554a724824b0d34bddc147d890",
+     "t_sec": 1.0
+    },
+    {
+     "sample_token": "c36e8482feb041de9f081e76396cf4fe",
+     "t_sec": 2.0
+    },
+    {
+     "sample_token": "eff61ec3657c4d1c9327e3fe6ca639d3",
+     "t_sec": 3.0
+    },
+    {
+     "sample_token": "2c77ee386aa0444aaf27140fe6cc8364",
+     "t_sec": 4.0
+    },
+    {
+     "sample_token": "b902d29df24c4efda414a9a88ed57031",
+     "t_sec": 5.0
+    },
+    {
+     "sample_token": "7147d8d1b51b428fb408f34799325111",
+     "t_sec": 5.9
+    },
+    {
+     "sample_token": "2690c36281244c06b709e9f4eeb1317a",
+     "t_sec": 6.9
+    },
+    {
+     "sample_token": "25a4a6aa9096458285cba35c950f2717",
+     "t_sec": 8.0
+    },
+    {
+     "sample_token": "614c6962e44240b1b0ebb3eb351fe0eb",
+     "t_sec": 9.0
+    },
+    {
+     "sample_token": "41550a1f0b0548e5823b14d95e807c7d",
+     "t_sec": 10.5
+    },
+    {
+     "sample_token": "26f99f91a8e14038bd52aee4d00df394",
+     "t_sec": 11.5
+    },
+    {
+     "sample_token": "b4c279e61abf49bd871ff2ec4b13e115",
+     "t_sec": 12.5
+    },
+    {
+     "sample_token": "f2a6d0e38153467ba0d02706024e258d",
+     "t_sec": 13.5
+    },
+    {
+     "sample_token": "d61ef2ae3bd54793b8beec55061940f0",
+     "t_sec": 14.5
+    },
+    {
+     "sample_token": "dc53cf076d114df7bb59c2a0b3bc3154",
+     "t_sec": 15.5
+    },
+    {
+     "sample_token": "236f1ecb6ee7459d918cd011831674d6",
+     "t_sec": 16.5
+    },
+    {
+     "sample_token": "8cc06390249d4895b5b9b860f0952f24",
+     "t_sec": 17.5
+    },
+    {
+     "sample_token": "4d4e4c0fd8ec49bdb12788e0a9ecbce3",
+     "t_sec": 18.5
+    },
+    {
+     "sample_token": "abf3d91d3c28407e80e3334fe89c03cb",
+     "t_sec": 19.5
+    }
+   ]
+  }
+ },
+ "dev_frames": [
+  {
+   "scene": "scene-0061",
+   "camera": "CAM_FRONT",
+   "keyframe_index": 19,
+   "sample_token": "b26e791522294bec90f86fd72226e35c",
+   "t_sec": 9.6
+  },
+  {
+   "scene": "scene-0553",
+   "camera": "CAM_FRONT",
+   "keyframe_index": 22,
+   "sample_token": "27900b9c3cfb48ed8b49087098d4a15a",
+   "t_sec": 10.9
+  },
+  {
+   "scene": "scene-0796",
+   "camera": "CAM_FRONT_RIGHT",
+   "keyframe_index": 19,
+   "sample_token": "4786b3c0d0a24c8b86b0676d32dd5919",
+   "t_sec": 9.6
+  },
+  {
+   "scene": "scene-1077",
+   "camera": "CAM_FRONT",
+   "keyframe_index": 22,
+   "sample_token": "d148d50ba9be44bcb2105d8da47425b4",
+   "t_sec": 11.0
+  },
+  {
+   "scene": "scene-1094",
+   "camera": "CAM_FRONT",
+   "keyframe_index": 19,
+   "sample_token": "acf9fcbeb1e346b98640f694f15460e8",
+   "t_sec": 9.5
+  }
+ ]
+}

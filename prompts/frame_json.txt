@@ -1,0 +1,10 @@
+This image comes from a car's {view} camera.
+List the road users and objects you can clearly see, using only these classes: car, truck, bus, construction vehicle,
+motorcycle, bicycle, pedestrian, traffic cone, barrier.
+For each class you see, give how many and their most common state:
+- car, truck, bus, construction vehicle: parked or in_traffic
+- pedestrian: walking, standing or sitting
+- bicycle, motorcycle: ridden or parked
+- traffic cone, barrier: none
+Leave out every class you do not see; an empty list is fine.
+Then say whether it is day or night, and describe the scene in one sentence. Answer in JSON only.

@@ -1,0 +1,79 @@
+paths:
+  nuscenes_root: data/sets/nuscenes/v1.0-mini   # devkit dataroot (holds samples/ and v1.0-mini/)
+  eval_set: data/eval_set
+  cache: data/cache
+  results: results
+  prompts: prompts
+  models: /models                               # the Docker volume, as both containers see it
+  selection: tests/fixtures/expected_selection.json   # reference selection; also lists the 5 development keyframes
+dataset: {version: v1.0-mini, url: "https://www.nuscenes.org/data/v1.0-mini.tgz"}
+selection:
+  cameras: [CAM_FRONT, CAM_FRONT_LEFT, CAM_FRONT_RIGHT]
+  clip_frames: 10                      # the 10 nested keyframes, about 2 s apart
+  frame_path: earlier_of_each_pair     # positions 0, 2, 4, 6, 8 of the 10: about 0, 4, 8, 12, 16 s
+tiers:
+  default: {min_visibility: 2, max_depth_m: 50, min_height_px: 30, min_lidar_pts: 1}
+  strict:  {min_visibility: 3, max_depth_m: 40, min_height_px: 40, min_lidar_pts: 1}
+  loose:   {min_visibility: 2, max_depth_m: 60, min_height_px: 20, min_lidar_pts: 1}
+  no_lidar: {min_visibility: 2, max_depth_m: 50, min_height_px: 30, min_lidar_pts: 0}
+image: {width: 768, height: 432, jpeg_quality: 90}
+models:
+  vlms:
+    lfm2.5-vl-450m:
+      repo: LiquidAI/LFM2.5-VL-450M-GGUF
+      file: LFM2.5-VL-450M-Q8_0.gguf
+      sha256: 263aca93039e22140d55e046831c700c796affa8143d7638581c488a30c712bc
+      mmproj: mmproj-LFM2.5-VL-450m-Q8_0.gguf
+      mmproj_sha256: ebfc428baa37efad8bae93864f914b2634a09009f91ad59f974fe1a1565d8561
+      template: templates/lfm2.5-vl.jinja           # the template inside its GGUF file, byte for byte
+      image_max_tokens: null                        # the model's default
+      image_tokens: 254                             # of one 768x432 frame, measured in M0
+    smolvlm2-500m:
+      repo: ggml-org/SmolVLM2-500M-Video-Instruct-GGUF
+      file: SmolVLM2-500M-Video-Instruct-Q8_0.gguf
+      sha256: 6f67b8036b2469fcd71728702720c6b51aebd759b78137a8120733b4d66438bc
+      mmproj: mmproj-SmolVLM2-500M-Video-Instruct-Q8_0.gguf
+      mmproj_sha256: 921dc7e259f308e5b027111fa185efcbf33db13f6e35749ddf7f5cdb60ef520b
+      template: templates/smolvlm2.jinja            # the template inside its GGUF file, byte for byte
+      image_max_tokens: null                        # fixed by the model
+      image_tokens: 200                             # of one 768x432 frame, measured in M0
+  embedding:
+    repo: Qwen/Qwen3-Embedding-0.6B-GGUF
+    file: Qwen3-Embedding-0.6B-Q8_0.gguf
+    sha256: 06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439
+    pooling: last
+server:
+  image: ghcr.io/ggml-org/llama.cpp:server@sha256:717b514ae769fce39288dcc6eec8f19314d19e8339020881beae7fce03e6928e
+  build: b13597-cbaade73f                           # what the pinned image reports
+  host: http://llama:8080
+  ctx_size: 8192
+  threads: 10                                       # the cores Docker has; recorded in run_meta.json
+  batch_size: 1024
+  ubatch_size: 1024
+  parallel: 1
+  flash_attn: auto
+  min_prompt_ratio: 0.9                             # below this share of the expected tokens a prompt was truncated
+  min_docker_memory_gb: 6                           # setup warns below it
+decoding:                                           # sent with every request and read back from the server
+  temperature: 0
+  seed: 7
+  top_k: 40
+  top_p: 1.0
+  min_p: 0.0
+  repeat_penalty: 1.0                               # 1.0 = off
+  presence_penalty: 0.0
+  frequency_penalty: 0.0
+  dry_multiplier: 0.0                               # DRY off
+  xtc_probability: 0.0                              # XTC off
+  cache_prompt: false
+  max_tokens: {frame: 400, clip: 120}
+  timeout_s: 900
+loops: {min_block_words: 2, min_repeats: 3}         # D17
+smoke:
+  clip: {scene: scene-0061, camera: CAM_FRONT_LEFT}   # not the camera of the evaluation set in this scene
+  max_run_minutes: 60                               # ask before a full run with a longer estimate
+run:
+  stages: [frames, clips]              # all 200 frame calls first, then the 20 clip calls
+blind:
+  frame_answer: "car"
+  clip_answer: "A city street with cars and pedestrians"

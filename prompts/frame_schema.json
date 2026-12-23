@@ -1,0 +1,12 @@
+{"type": "object",
+ "properties": {
+  "objects": {"type": "array", "items": {"type": "object",
+    "properties": {
+      "class": {"type": "string", "enum": ["car", "truck", "bus", "construction vehicle", "motorcycle", "bicycle",
+                                           "pedestrian", "traffic cone", "barrier"]},
+      "count": {"type": "integer", "minimum": 1},
+      "state": {"type": "string", "enum": ["parked", "in_traffic", "walking", "standing", "sitting", "ridden", "none"]}},
+    "required": ["class", "count", "state"]}},
+  "time_of_day": {"type": "string", "enum": ["day", "night"]},
+  "description": {"type": "string"}},
+ "required": ["objects", "time_of_day", "description"]}

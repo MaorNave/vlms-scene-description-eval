@@ -1,0 +1,8 @@
+nuscenes-devkit==1.2.0
+numpy<2
+pillow
+pyyaml
+requests
+pandas
+streamlit
+pytest

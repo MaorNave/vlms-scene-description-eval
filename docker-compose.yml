@@ -1,0 +1,32 @@
+services:
+  # One llama.cpp server for the three models, in router mode: it loads a model on its first call and keeps one in
+  # memory at a time. The flags of each model come from config.yaml, through the preset that ./run.sh setup writes.
+  llama:
+    image: ${LLAMA_IMAGE:?start it with ./run.sh, which reads the pinned image from config.yaml}
+    command: ["--models-preset", "/preset/models.ini", "--models-max", "1", "--offline"]
+    volumes:
+      - models:/models:ro
+      - ./templates:/templates:ro
+      - ./data/cache/server:/preset:ro
+    expose: ["8080"]
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:8080/health"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
+
+  app:
+    build: .
+    environment:
+      LLAMA_HOST: http://llama:8080
+    volumes:
+      - ./config.yaml:/project/config.yaml:ro
+      - ./prompts:/project/prompts:ro
+      - ./templates:/project/templates:ro
+      - ./data:/project/data
+      - ./results:/project/results
+      - models:/models
+    ports: ["127.0.0.1:8501:8501"]
+
+volumes:
+  models:
