@@ -15,8 +15,12 @@ services:
       timeout: 5s
       retries: 30
 
+  # The Python code: ./run.sh runs each step in it, and ./run.sh app starts its default command, the Streamlit app.
   app:
     build: .
+    command: ["streamlit", "run", "app/streamlit_app.py", "--server.address=0.0.0.0", "--server.port=8501",
+              "--server.headless=true", "--browser.gatherUsageStats=false", "--browser.serverAddress=localhost",
+              "--client.toolbarMode=viewer"]
     environment:
       LLAMA_HOST: http://llama:8080
     volumes:

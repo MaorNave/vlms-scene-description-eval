@@ -1,0 +1,31 @@
+system,answer,scene,similarity,margin,rank,closest_scene
+blind|clip,A city street with cars and pedestrians,scene-0061,0.582244,-0.023880,7,scene-1077
+blind|clip,A city street with cars and pedestrians,scene-0103,0.543232,-0.067226,10,scene-1077
+blind|clip,A city street with cars and pedestrians,scene-0553,0.588223,-0.017236,5,scene-1077
+blind|clip,A city street with cars and pedestrians,scene-0655,0.647572,0.048707,2,scene-1077
+blind|clip,A city street with cars and pedestrians,scene-0757,0.622224,0.020542,4,scene-1077
+blind|clip,A city street with cars and pedestrians,scene-0796,0.636238,0.036113,3,scene-1077
+blind|clip,A city street with cars and pedestrians,scene-0916,0.582873,-0.023181,6,scene-1077
+blind|clip,A city street with cars and pedestrians,scene-1077,0.695614,0.102087,1,scene-1077
+blind|clip,A city street with cars and pedestrians,scene-1094,0.564059,-0.044086,9,scene-1077
+blind|clip,A city street with cars and pedestrians,scene-1100,0.575080,-0.031840,8,scene-1077
+lfm2.5-vl-450m|clip,"Morning, clear, urban, white car, traffic cones, trees, buildings, street signs, pedestrian, construction, orange cones",scene-0061,0.558800,-0.001546,5,scene-1077
+lfm2.5-vl-450m|clip,"Daytime, cloudy, street, car, pedestrian, traffic light, crosswalk, buildings, cars, trees, street signs",scene-0103,0.522638,-0.085344,10,scene-1077
+lfm2.5-vl-450m|clip,"Morning, clear, city, car, crosswalk, traffic lights, buildings, pedestrians, street signs, crosswalk markings",scene-0553,0.592773,-0.003955,5,scene-1077
+lfm2.5-vl-450m|clip,"Morning, clear, asphalt, car, traffic cones, buildings, trees, street signs, pedestrian, crosswalk, vehicles",scene-0655,0.685523,0.096389,2,scene-1077
+lfm2.5-vl-450m|clip,"Morning, overcast, street, car, traffic light, construction, metal fence, red sign, white box, white tank.",scene-0757,0.518770,-0.068206,9,scene-1077
+lfm2.5-vl-450m|clip,"Morning, clear, blue sky, blue car, sidewalk, trees, buildings, street, road, sidewalk, car, car",scene-0796,0.547845,0.006146,5,scene-1077
+lfm2.5-vl-450m|clip,"Daytime, overcast, road, car, pedestrian, sidewalk, trees, building, streetlight, road signs",scene-0916,0.580944,-0.012649,6,scene-1077
+lfm2.5-vl-450m|clip,"night, rainy, highway, car, headlights, streetlights, trees, cars, road, white lines, white lines, white lines, white lines",scene-1077,0.693069,0.127577,1,scene-1077
+lfm2.5-vl-450m|clip,"Night, rainy, car, street, traffic, pedestrian, streetlights, buildings, vehicles, road, sidewalk, trees",scene-1094,0.712477,0.093562,2,scene-1077
+lfm2.5-vl-450m|clip,"Night, wet, car, bus, street, traffic lights, buildings, trees, streetlights, wet road, cars, bus, traffic",scene-1100,0.669426,0.051890,4,scene-1077
+smolvlm2-500m|clip,"2:00 pm, sunny, city street, driving, traffic, construction, construction workers, construction vehicles, construction materials",scene-0061,0.610480,0.081115,2,scene-1077
+smolvlm2-500m|clip,"2:00 pm, cloudy, brick buildings, traffic, pedestrians, traffic lights, traffic cones",scene-0103,0.483384,-0.052676,10,scene-1077
+smolvlm2-500m|clip,"2:00 pm, city street, traffic, pedestrians, traffic lights, cars, traffic cones, traffic signs",scene-0553,0.572533,0.005152,5,scene-1077
+smolvlm2-500m|clip,"2:00 PM, clear, residential street, driving, traffic, pedestrians, vehicles, traffic lights, buildings, cars, trees, street signs, traffic cones, construction",scene-0655,0.611525,0.063228,2,scene-1077
+smolvlm2-500m|clip,"2:00 pm, rainy, brick building, driving, traffic light, traffic",scene-0757,0.567857,0.029646,3,scene-1077
+smolvlm2-500m|clip,"2:00 pm, sunny, city street, driving, traffic, pedestrians, traffic lights, traffic cones, traffic signs, traffic barriers",scene-0796,0.600985,0.008327,5,scene-1077
+smolvlm2-500m|clip,"2:00 pm, rainy, residential street, driving, pedestrians, traffic, vehicles, trees, buildings, parked cars",scene-0916,0.547584,-0.028845,8,scene-1094
+smolvlm2-500m|clip,"night, wet road, car, traffic, road, street, traffic lights",scene-1077,0.765461,0.161866,1,scene-1077
+smolvlm2-500m|clip,"night, rain, road, traffic, cars, traffic lights, street",scene-1094,0.706539,0.078102,2,scene-1077
+smolvlm2-500m|clip,"night, wet street, traffic, cars, traffic lights, streetlights, traffic cones",scene-1100,0.711920,0.063483,2,scene-1077

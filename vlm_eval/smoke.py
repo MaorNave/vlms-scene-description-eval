@@ -1,11 +1,9 @@
-"""M0 feasibility and timing: both models on the 5 development frames and on one 10-image development clip.
+"""The timing of the smoke test: both models on the 5 development frames and on one 10-image development clip.
 
 Writes data/cache/smoke_answers.jsonl and data/cache/timing.json, and prints the estimated time of the full run. No
 development image is in the evaluation set: the frames are other keyframes, the clip is from another camera.
 """
 import base64
-import hashlib
-import io
 import json
 import threading
 import time
@@ -13,17 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from statistics import mean
 
-from PIL import Image
-
-from vlm_eval import config, llm_client, loops, nusc_io, server
-
-
-def encode(cfg, path):
-    """An image as the models get it: resized to the input size, JPEG, base64."""
-    buffer = io.BytesIO()
-    resized = Image.open(path).resize((cfg["image"]["width"], cfg["image"]["height"]), Image.LANCZOS)
-    resized.save(buffer, "JPEG", quality=cfg["image"]["jpeg_quality"])
-    return base64.b64encode(buffer.getvalue()).decode()
+from vlm_eval import build_set, config, infer, jsonl, llm_client, nusc_io, server
 
 
 def development_set(cfg):
@@ -33,35 +21,16 @@ def development_set(cfg):
 
     def item(scene, camera, keyframes):
         images = [nusc_io.camera_image(nusc, keyframe["sample_token"], camera) for keyframe in keyframes]
-        return {"scene": scene, "view": camera.removeprefix("CAM_").replace("_", "-").lower(),
-                "frame_ids": [frame_id for frame_id, _ in images], "images": [encode(cfg, path) for _, path in images]}
+        return {"scene": scene, "camera": camera, "frame_ids": [frame_id for frame_id, _ in images],
+                "images": [base64.b64encode(build_set.resized(cfg, path)).decode() for _, path in images]}
 
     clip = cfg["smoke"]["clip"]
     return ([item(frame["scene"], frame["camera"], [frame]) for frame in selection["dev_frames"]],
             item(clip["scene"], clip["camera"], selection["scenes"][clip["scene"]]["frames"]))
 
 
-def ask(cfg, model, prompt_id, item):
-    """One call, as a row with the fields of the answers cache."""
-    folder = Path(cfg["paths"]["prompts"])
-    text = (folder / f"{prompt_id}.txt").read_text().strip()
-    schema = (folder / "frame_schema.json").read_text() if prompt_id == "frame_json" else "null"
-    path = "clip" if prompt_id == "clip" else "frame"
-    answer = llm_client.chat(cfg, model, text.format(view=item["view"], n=len(item["images"])), item["images"], path,
-                             json.loads(schema))
-    return {"system": f"{model}|{prompt_id}", "model": model, "prompt_id": prompt_id, "scene": item["scene"],
-            "prompt_hash": hashlib.sha1((text + schema).encode()).hexdigest(), "frame_ids": item["frame_ids"], **answer,
-            **loops.review(answer["response"], answer["finish_reason"], prompt_id, cfg["loops"]),
-            "settings": llm_client.settings(cfg, path), "created_at": datetime.now(timezone.utc).isoformat()}
-
-
-def store(rows, path):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text("".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows))
-
-
 def used_memory_gib():
-    """The memory in use in the whole Docker machine, measured as in the pilot."""
+    """The memory in use in the whole Docker machine."""
     sizes = {line.split(":")[0]: int(line.split()[1]) for line in open("/proc/meminfo")}
     return (sizes["MemTotal"] - sizes["MemAvailable"]) / 2**20
 
@@ -69,13 +38,6 @@ def used_memory_gib():
 def watch_memory(samples, stop):
     while not stop.wait(0.2):
         samples.append(used_memory_gib())
-
-
-def print_row(row):
-    loop = f" | loop: '{row['loop']['block']}' x{row['loop']['count']}" if row["loop"] else ""
-    print(f"  {row['prompt_id']:<10} {row['scene']} {row['total_s']:6.1f} s | prompt {row['prompt_tokens']} of "
-          f"{row['expected_prompt_tokens']} tokens | output {row['output_tokens']:3d}, {row['finish_reason']}"
-          f"{', ' + row['outcome'] if row['outcome'] else ''}{', TRUNCATED' if row['truncated'] else ''}{loop}")
 
 
 def run_model(cfg, model, frames, clip):
@@ -89,11 +51,9 @@ def run_model(cfg, model, frames, clip):
     print(f"{model}: loaded in {load_s:.1f} s")
     for prompt_id, items in (("frame_free", frames), ("frame_json", frames), ("clip", [clip])):
         for item in items:
-            rows.append(ask(cfg, model, prompt_id, item))
-            print_row(rows[-1])
-        sent = llm_client.settings(cfg, "clip" if prompt_id == "clip" else "frame")
-        sent.pop("cache_prompt")   # the server does not report it with a call
-        server.stop_if_different(model, sent, llm_client.last_settings(cfg, model))
+            rows.append(infer.ask(cfg, model, prompt_id, item))
+            print(f"  {infer.describe(rows[-1])}")
+        server.check_last_call(cfg, model, infer.path_of(prompt_id))
     stop.set()
     seconds = {p: mean(r["total_s"] for r in rows if r["prompt_id"] == p) for p in ("frame_free", "frame_json", "clip")}
     return rows, {"load_s": load_s, "seconds": seconds, "clip_prompt_tokens": rows[-1]["prompt_tokens"],
@@ -118,7 +78,7 @@ def main():
     for model in cfg["models"]["vlms"]:
         answers, timing["models"][model] = run_model(cfg, model, frames, clip)
         rows += answers
-        store(rows, Path(cfg["paths"]["cache"], "smoke_answers.jsonl"))
+        jsonl.write(Path(cfg["paths"]["cache"], "smoke_answers.jsonl"), rows)
         t = timing["models"][model]
         print(f"  mean seconds: P1 {t['seconds']['frame_free']:.1f}, P2 {t['seconds']['frame_json']:.1f}, clip "
               f"{t['seconds']['clip']:.1f} | peak Docker memory {t['memory_gib']['peak']:.1f} GiB "

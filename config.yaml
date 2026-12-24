@@ -16,10 +16,13 @@ tiers:
   strict:  {min_visibility: 3, max_depth_m: 40, min_height_px: 40, min_lidar_pts: 1}
   loose:   {min_visibility: 2, max_depth_m: 60, min_height_px: 20, min_lidar_pts: 1}
   no_lidar: {min_visibility: 2, max_depth_m: 50, min_height_px: 30, min_lidar_pts: 0}
-image: {width: 768, height: 432, jpeg_quality: 90}
+image: {width: 768, height: 432, jpeg_quality: 90, patch_px: 16, check_widths: [1024, 768, 512]}   # D14
+representativeness: {depth_bins_m: [10, 20, 30, 50], draws: 300, seed: 0}                          # D3
 models:
   vlms:
     lfm2.5-vl-450m:
+      name: LFM2.5-VL-450M
+      short: LFM2.5                                 # in the tables of the report
       repo: LiquidAI/LFM2.5-VL-450M-GGUF
       file: LFM2.5-VL-450M-Q8_0.gguf
       sha256: 263aca93039e22140d55e046831c700c796affa8143d7638581c488a30c712bc
@@ -27,8 +30,10 @@ models:
       mmproj_sha256: ebfc428baa37efad8bae93864f914b2634a09009f91ad59f974fe1a1565d8561
       template: templates/lfm2.5-vl.jinja           # the template inside its GGUF file, byte for byte
       image_max_tokens: null                        # the model's default
-      image_tokens: 254                             # of one 768x432 frame, measured in M0
+      image_tokens: 254                             # of one 768x432 frame, as the server counts them
     smolvlm2-500m:
+      name: SmolVLM2-500M-Video-Instruct
+      short: SmolVLM2
       repo: ggml-org/SmolVLM2-500M-Video-Instruct-GGUF
       file: SmolVLM2-500M-Video-Instruct-Q8_0.gguf
       sha256: 6f67b8036b2469fcd71728702720c6b51aebd759b78137a8120733b4d66438bc
@@ -36,7 +41,7 @@ models:
       mmproj_sha256: 921dc7e259f308e5b027111fa185efcbf33db13f6e35749ddf7f5cdb60ef520b
       template: templates/smolvlm2.jinja            # the template inside its GGUF file, byte for byte
       image_max_tokens: null                        # fixed by the model
-      image_tokens: 200                             # of one 768x432 frame, measured in M0
+      image_tokens: 200                             # of one 768x432 frame, as the server counts them
   embedding:
     repo: Qwen/Qwen3-Embedding-0.6B-GGUF
     file: Qwen3-Embedding-0.6B-Q8_0.gguf

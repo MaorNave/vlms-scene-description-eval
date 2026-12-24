@@ -5,7 +5,7 @@ import json
 
 import pytest
 
-from vlm_eval import config, server, smoke
+from vlm_eval import config, infer, jsonl, server, smoke
 
 pytestmark = pytest.mark.server
 CFG = config.load()
@@ -24,8 +24,8 @@ def test_call(development_set, tmp_path, model, prompt_id):
     item = clip if prompt_id == "clip" else frames[0]
     assert len(item["images"]) == (10 if prompt_id == "clip" else 1)
 
-    smoke.store([smoke.ask(CFG, model, prompt_id, item)], tmp_path / "answers.jsonl")
-    row = json.loads((tmp_path / "answers.jsonl").read_text())
+    jsonl.append(tmp_path / "answers.jsonl", infer.ask(CFG, model, prompt_id, item))
+    row, = jsonl.read(tmp_path / "answers.jsonl")
 
     assert row["prompt_tokens"] == row["expected_prompt_tokens"]
     assert not row["truncated"]

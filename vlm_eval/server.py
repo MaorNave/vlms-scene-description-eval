@@ -1,4 +1,6 @@
 """The flags the llama.cpp server starts with, and the check that it runs with the settings of config.yaml."""
+import hashlib
+import json
 import math
 import os
 import sys
@@ -79,7 +81,8 @@ def differences(expected, reported):
     def same(a, b):
         numbers = isinstance(a, (int, float)) and isinstance(b, (int, float))
         return math.isclose(a, b, rel_tol=1e-6) if numbers else a == b
-    return {name: (value, reported.get(name)) for name, value in expected.items() if not same(value, reported.get(name))}
+    return {name: (value, reported.get(name)) for name, value in expected.items()
+            if not same(value, reported.get(name))}
 
 
 def stop_if_different(name, expected, reported):
@@ -98,6 +101,21 @@ def check(cfg):
         stop_if_different(name, expected, reports[name])
         print(f"  {name}: {len(expected)} settings read back, all equal to config.yaml")
     return reports
+
+
+def check_last_call(cfg, model, path):
+    """Stop if the server applied other settings to its last call than those sent. `path` is frame or clip."""
+    sent = llm_client.settings(cfg, path)
+    sent.pop("cache_prompt")   # the server does not report it with a call
+    stop_if_different(model, sent, llm_client.last_settings(cfg, model))
+
+
+def save_report(cfg, reports):
+    """Keep what the server reports, and the machine it runs on, for results/run_meta.json."""
+    models = {name: report | {"chat_template": hashlib.sha256((report["chat_template"] or "").encode()).hexdigest()}
+              for name, report in reports.items()}   # the text of the template is in templates/
+    path = Path(cfg["paths"]["cache"], "server.json")
+    path.write_text(json.dumps({"docker": machine(), "models": models}, indent=1) + "\n")
 
 
 if __name__ == "__main__":

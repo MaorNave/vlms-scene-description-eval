@@ -1,0 +1,2410 @@
+{
+ "definitions": {
+  "in_image": "devkit BoxVisibility.ANY: all 8 corners in front of the camera (z > 0.1 m) and at least one corner inside the image with z > 1 m",
+  "salient": "in_image and visibility token >= 2 (>= 40%) and center depth <= 50 m and clipped 2D box height >= 30 px (at 1600x900) and num_lidar_pts >= 1",
+  "classes": "pedestrian = human.pedestrian.*; car = vehicle.car + vehicle.emergency.*; truck = vehicle.truck + vehicle.trailer; bus = vehicle.bus.*; constr_veh = vehicle.construction; motorcycle; bicycle; cone = movable_object.trafficcone; barrier = movable_object.barrier; everything else ignored"
+ },
+ "frames": [
+  {
+   "scene": "scene-0061",
+   "camera": "CAM_FRONT",
+   "sample_token": "ca9a282c9e77460f8360f564131a8af5",
+   "t_sec": 0.0,
+   "salient": {
+    "barrier": 13,
+    "car": 3,
+    "pedestrian": 5,
+    "truck": 2
+   },
+   "in_image": {
+    "barrier": 19,
+    "bicycle": 1,
+    "car": 7,
+    "constr_veh": 1,
+    "pedestrian": 17,
+    "truck": 2
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ],
+    "pedestrian": [
+     "pedestrian.moving",
+     "pedestrian.standing"
+    ],
+    "truck": [
+     "vehicle.moving",
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0061",
+   "camera": "CAM_FRONT",
+   "sample_token": "c923fe08b2ff4e27975d2bf30934383b",
+   "t_sec": 2.0,
+   "salient": {
+    "barrier": 3,
+    "bicycle": 1,
+    "car": 4,
+    "cone": 1,
+    "pedestrian": 7,
+    "truck": 1
+   },
+   "in_image": {
+    "barrier": 17,
+    "bicycle": 1,
+    "car": 9,
+    "cone": 3,
+    "constr_veh": 1,
+    "motorcycle": 1,
+    "pedestrian": 15,
+    "truck": 3
+   },
+   "salient_attributes": {
+    "bicycle": [
+     "cycle.with_rider"
+    ],
+    "car": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ],
+    "pedestrian": [
+     "pedestrian.moving",
+     "pedestrian.standing"
+    ],
+    "truck": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0061",
+   "camera": "CAM_FRONT",
+   "sample_token": "be99ffc878b24aca8956bbb4e0f97d0c",
+   "t_sec": 4.0,
+   "salient": {
+    "barrier": 4,
+    "car": 3,
+    "constr_veh": 1,
+    "motorcycle": 1,
+    "pedestrian": 8,
+    "truck": 2
+   },
+   "in_image": {
+    "barrier": 18,
+    "bus": 1,
+    "car": 6,
+    "cone": 3,
+    "constr_veh": 1,
+    "motorcycle": 1,
+    "pedestrian": 14,
+    "truck": 4
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ],
+    "constr_veh": [
+     "vehicle.stopped"
+    ],
+    "motorcycle": [
+     "cycle.without_rider"
+    ],
+    "pedestrian": [
+     "pedestrian.moving",
+     "pedestrian.standing"
+    ],
+    "truck": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0061",
+   "camera": "CAM_FRONT",
+   "sample_token": "bc3c8a953f6b4dcdb77b521d89f3d9d5",
+   "t_sec": 6.0,
+   "salient": {
+    "barrier": 10,
+    "car": 2,
+    "cone": 1,
+    "constr_veh": 2,
+    "pedestrian": 12,
+    "truck": 3
+   },
+   "in_image": {
+    "barrier": 17,
+    "bus": 1,
+    "car": 5,
+    "cone": 5,
+    "constr_veh": 2,
+    "pedestrian": 18,
+    "truck": 3
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ],
+    "constr_veh": [
+     "vehicle.stopped"
+    ],
+    "pedestrian": [
+     "pedestrian.moving",
+     "pedestrian.standing"
+    ],
+    "truck": [
+     "vehicle.stopped"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0061",
+   "camera": "CAM_FRONT",
+   "sample_token": "88449a5cb1644a199c1c11f6ac034867",
+   "t_sec": 8.0,
+   "salient": {
+    "barrier": 6,
+    "car": 2,
+    "cone": 3,
+    "constr_veh": 1,
+    "pedestrian": 4,
+    "truck": 2
+   },
+   "in_image": {
+    "barrier": 12,
+    "car": 4,
+    "cone": 9,
+    "constr_veh": 1,
+    "pedestrian": 5,
+    "truck": 2
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ],
+    "constr_veh": [
+     "vehicle.stopped"
+    ],
+    "pedestrian": [
+     "pedestrian.standing"
+    ],
+    "truck": [
+     "vehicle.stopped"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0061",
+   "camera": "CAM_FRONT",
+   "sample_token": "c844bf5a9f2243ff8f4bf2c85fe218ff",
+   "t_sec": 10.1,
+   "salient": {
+    "barrier": 3,
+    "car": 2,
+    "cone": 3,
+    "constr_veh": 1,
+    "truck": 2
+   },
+   "in_image": {
+    "barrier": 3,
+    "car": 2,
+    "cone": 20,
+    "constr_veh": 1,
+    "truck": 2
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ],
+    "constr_veh": [
+     "vehicle.stopped"
+    ],
+    "truck": [
+     "vehicle.stopped"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0061",
+   "camera": "CAM_FRONT",
+   "sample_token": "4711bcd34644420da8bc77163431888e",
+   "t_sec": 11.5,
+   "salient": {
+    "bicycle": 1,
+    "car": 1,
+    "cone": 8,
+    "truck": 1
+   },
+   "in_image": {
+    "bicycle": 2,
+    "car": 1,
+    "cone": 23,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "bicycle": [
+     "cycle.without_rider"
+    ],
+    "car": [
+     "vehicle.moving"
+    ],
+    "truck": [
+     "vehicle.stopped"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0061",
+   "camera": "CAM_FRONT",
+   "sample_token": "a7acb150914b40bdad9a2dc4e657cbf9",
+   "t_sec": 13.6,
+   "salient": {
+    "bicycle": 2,
+    "car": 1,
+    "cone": 7
+   },
+   "in_image": {
+    "bicycle": 2,
+    "car": 1,
+    "cone": 21
+   },
+   "salient_attributes": {
+    "bicycle": [
+     "cycle.without_rider"
+    ],
+    "car": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0061",
+   "camera": "CAM_FRONT",
+   "sample_token": "5fda58ee3ae44ab9b4bbac7a2de66c27",
+   "t_sec": 15.5,
+   "salient": {
+    "bicycle": 1,
+    "car": 1,
+    "cone": 10
+   },
+   "in_image": {
+    "bicycle": 2,
+    "car": 1,
+    "cone": 20,
+    "pedestrian": 1
+   },
+   "salient_attributes": {
+    "bicycle": [
+     "cycle.without_rider"
+    ],
+    "car": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0061",
+   "camera": "CAM_FRONT",
+   "sample_token": "aa581aac963a4fad848ac11fe66e8637",
+   "t_sec": 17.5,
+   "salient": {
+    "car": 1,
+    "cone": 7
+   },
+   "in_image": {
+    "bicycle": 2,
+    "car": 1,
+    "cone": 17,
+    "pedestrian": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0103",
+   "camera": "CAM_FRONT",
+   "sample_token": "3e8750f331d7499e9b5123e9eb70f2e2",
+   "t_sec": 0.0,
+   "salient": {
+    "car": 1,
+    "pedestrian": 7
+   },
+   "in_image": {
+    "car": 2,
+    "pedestrian": 12
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0103",
+   "camera": "CAM_FRONT",
+   "sample_token": "747aa46b9a4641fe90db05d97db2acea",
+   "t_sec": 2.0,
+   "salient": {
+    "car": 4,
+    "pedestrian": 10
+   },
+   "in_image": {
+    "car": 8,
+    "pedestrian": 13,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.parked",
+     "vehicle.stopped"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0103",
+   "camera": "CAM_FRONT",
+   "sample_token": "fa65a298c01f44e7a182bbf9e5fe3697",
+   "t_sec": 4.0,
+   "salient": {
+    "car": 5,
+    "cone": 1,
+    "pedestrian": 4
+   },
+   "in_image": {
+    "car": 9,
+    "cone": 1,
+    "pedestrian": 5,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.parked",
+     "vehicle.stopped"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0103",
+   "camera": "CAM_FRONT",
+   "sample_token": "0d0700a2284e477db876c3ee1d864668",
+   "t_sec": 6.0,
+   "salient": {
+    "car": 5,
+    "cone": 1,
+    "pedestrian": 1
+   },
+   "in_image": {
+    "car": 9,
+    "cone": 1,
+    "pedestrian": 2,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.parked"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0103",
+   "camera": "CAM_FRONT",
+   "sample_token": "0a0d6b8c2e884134a3b48df43d54c36a",
+   "t_sec": 7.9,
+   "salient": {
+    "car": 3,
+    "pedestrian": 2
+   },
+   "in_image": {
+    "car": 12,
+    "motorcycle": 1,
+    "pedestrian": 2,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.parked"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0103",
+   "camera": "CAM_FRONT",
+   "sample_token": "5b03af7a953245b5a3b23191ed4da62a",
+   "t_sec": 9.9,
+   "salient": {
+    "car": 6
+   },
+   "in_image": {
+    "car": 20,
+    "motorcycle": 1,
+    "pedestrian": 3,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0103",
+   "camera": "CAM_FRONT",
+   "sample_token": "0af0feb5b1394b928dd13d648de898f5",
+   "t_sec": 11.9,
+   "salient": {
+    "car": 7,
+    "motorcycle": 1,
+    "pedestrian": 1,
+    "truck": 1
+   },
+   "in_image": {
+    "bicycle": 1,
+    "car": 18,
+    "motorcycle": 1,
+    "pedestrian": 4,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.parked"
+    ],
+    "motorcycle": [
+     "cycle.without_rider"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ],
+    "truck": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0103",
+   "camera": "CAM_FRONT",
+   "sample_token": "4cf5d6c3f6ab42aab23f67b5a9782d1a",
+   "t_sec": 13.8,
+   "salient": {
+    "bicycle": 1,
+    "car": 9,
+    "motorcycle": 1,
+    "pedestrian": 1,
+    "truck": 1
+   },
+   "in_image": {
+    "bicycle": 1,
+    "car": 15,
+    "motorcycle": 1,
+    "pedestrian": 4,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "bicycle": [
+     "cycle.with_rider"
+    ],
+    "car": [
+     "vehicle.parked"
+    ],
+    "motorcycle": [
+     "cycle.without_rider"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ],
+    "truck": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0103",
+   "camera": "CAM_FRONT",
+   "sample_token": "ce94ef7a0522468e81c0e2b3a2f1e12d",
+   "t_sec": 15.9,
+   "salient": {
+    "bicycle": 1,
+    "car": 10,
+    "truck": 1
+   },
+   "in_image": {
+    "bicycle": 1,
+    "car": 11,
+    "pedestrian": 3,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "bicycle": [
+     "cycle.with_rider"
+    ],
+    "car": [
+     "vehicle.parked"
+    ],
+    "truck": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0103",
+   "camera": "CAM_FRONT",
+   "sample_token": "b9ea04a6121d4a8bb00199b885aa5ef0",
+   "t_sec": 17.9,
+   "salient": {
+    "car": 8,
+    "truck": 1
+   },
+   "in_image": {
+    "car": 11,
+    "cone": 1,
+    "pedestrian": 2,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.parked"
+    ],
+    "truck": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0553",
+   "camera": "CAM_FRONT",
+   "sample_token": "8687ba92abd3406aa797115b874ebeba",
+   "t_sec": 0.0,
+   "salient": {
+    "bicycle": 1
+   },
+   "in_image": {
+    "barrier": 1,
+    "bicycle": 1,
+    "car": 2,
+    "pedestrian": 3
+   },
+   "salient_attributes": {
+    "bicycle": [
+     "cycle.with_rider"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0553",
+   "camera": "CAM_FRONT",
+   "sample_token": "2021b6b367984ad7b18464a550d0ae8d",
+   "t_sec": 2.0,
+   "salient": {},
+   "in_image": {
+    "barrier": 5,
+    "car": 2,
+    "pedestrian": 4
+   },
+   "salient_attributes": {}
+  },
+  {
+   "scene": "scene-0553",
+   "camera": "CAM_FRONT",
+   "sample_token": "6dabc0fb1df045558f802246dd186b3f",
+   "t_sec": 4.0,
+   "salient": {
+    "car": 2,
+    "truck": 1
+   },
+   "in_image": {
+    "barrier": 5,
+    "car": 4,
+    "pedestrian": 4,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ],
+    "truck": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0553",
+   "camera": "CAM_FRONT",
+   "sample_token": "dde297c8e12f44c4bc2f2c80e49d2b5a",
+   "t_sec": 6.0,
+   "salient": {
+    "bus": 2,
+    "car": 1,
+    "truck": 1
+   },
+   "in_image": {
+    "barrier": 5,
+    "bus": 2,
+    "car": 4,
+    "pedestrian": 4,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.moving"
+    ],
+    "car": [
+     "vehicle.moving"
+    ],
+    "truck": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0553",
+   "camera": "CAM_FRONT",
+   "sample_token": "05bc09f952ab4cf8b754405f20d503c5",
+   "t_sec": 7.9,
+   "salient": {
+    "bus": 1,
+    "car": 1,
+    "pedestrian": 4
+   },
+   "in_image": {
+    "barrier": 5,
+    "bus": 1,
+    "car": 4,
+    "pedestrian": 7
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.moving"
+    ],
+    "car": [
+     "vehicle.moving"
+    ],
+    "pedestrian": [
+     "pedestrian.moving",
+     "pedestrian.sitting_lying_down"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0553",
+   "camera": "CAM_FRONT",
+   "sample_token": "ecd49e3c38624c77b8aac8df445d49ba",
+   "t_sec": 9.9,
+   "salient": {
+    "car": 2,
+    "pedestrian": 5
+   },
+   "in_image": {
+    "barrier": 5,
+    "bus": 1,
+    "car": 4,
+    "pedestrian": 8
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ],
+    "pedestrian": [
+     "pedestrian.moving",
+     "pedestrian.sitting_lying_down"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0553",
+   "camera": "CAM_FRONT",
+   "sample_token": "313a60afcab5481a94a4815e0d1a6496",
+   "t_sec": 12.3,
+   "salient": {
+    "car": 2,
+    "pedestrian": 6
+   },
+   "in_image": {
+    "barrier": 4,
+    "bus": 1,
+    "car": 4,
+    "pedestrian": 11
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0553",
+   "camera": "CAM_FRONT",
+   "sample_token": "3a064c48e47b489a8b442b8081f877b6",
+   "t_sec": 14.3,
+   "salient": {
+    "car": 1,
+    "pedestrian": 5
+   },
+   "in_image": {
+    "barrier": 4,
+    "bus": 1,
+    "car": 3,
+    "pedestrian": 9
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0553",
+   "camera": "CAM_FRONT",
+   "sample_token": "4d7cf1ad5f9c4842bb6f135e058deed4",
+   "t_sec": 16.3,
+   "salient": {
+    "pedestrian": 4
+   },
+   "in_image": {
+    "barrier": 4,
+    "bus": 1,
+    "car": 2,
+    "pedestrian": 8
+   },
+   "salient_attributes": {
+    "pedestrian": [
+     "pedestrian.moving",
+     "pedestrian.sitting_lying_down"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0553",
+   "camera": "CAM_FRONT",
+   "sample_token": "6f114ec641f8426399b69e844c0dfd62",
+   "t_sec": 18.4,
+   "salient": {
+    "pedestrian": 4
+   },
+   "in_image": {
+    "barrier": 4,
+    "bus": 1,
+    "car": 2,
+    "pedestrian": 8
+   },
+   "salient_attributes": {
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0655",
+   "camera": "CAM_FRONT",
+   "sample_token": "5991fad3280c4f84b331536c32001a04",
+   "t_sec": 0.0,
+   "salient": {
+    "car": 6,
+    "truck": 1
+   },
+   "in_image": {
+    "car": 16,
+    "constr_veh": 1,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.parked"
+    ],
+    "truck": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0655",
+   "camera": "CAM_FRONT",
+   "sample_token": "6af01b48aec7475eac1f8e9add0276ff",
+   "t_sec": 2.0,
+   "salient": {
+    "car": 8,
+    "truck": 1
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 17,
+    "constr_veh": 2,
+    "pedestrian": 2,
+    "truck": 3
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.parked"
+    ],
+    "truck": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0655",
+   "camera": "CAM_FRONT",
+   "sample_token": "79937d5eae1d450499677a0dcffa210c",
+   "t_sec": 3.8,
+   "salient": {
+    "car": 9,
+    "pedestrian": 1
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 16,
+    "constr_veh": 2,
+    "pedestrian": 3,
+    "truck": 3
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.parked"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0655",
+   "camera": "CAM_FRONT",
+   "sample_token": "39bc0a6b3692446d8ba3bde3d6a0774e",
+   "t_sec": 5.8,
+   "salient": {
+    "car": 5,
+    "pedestrian": 1,
+    "truck": 1
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 11,
+    "constr_veh": 2,
+    "pedestrian": 1,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.parked"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ],
+    "truck": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0655",
+   "camera": "CAM_FRONT",
+   "sample_token": "447c96d132e9494e8b03050e8dcae124",
+   "t_sec": 7.7,
+   "salient": {
+    "car": 3,
+    "cone": 1,
+    "pedestrian": 1,
+    "truck": 1
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 9,
+    "cone": 1,
+    "constr_veh": 2,
+    "pedestrian": 1,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.parked"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ],
+    "truck": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0655",
+   "camera": "CAM_FRONT",
+   "sample_token": "0d7263a5b8264cad996582d6219ef1f2",
+   "t_sec": 9.8,
+   "salient": {
+    "bus": 1,
+    "car": 1,
+    "constr_veh": 1
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 13,
+    "cone": 2,
+    "constr_veh": 2
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.stopped"
+    ],
+    "car": [
+     "vehicle.parked"
+    ],
+    "constr_veh": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0655",
+   "camera": "CAM_FRONT",
+   "sample_token": "0402e40724984f3b833496067d46c771",
+   "t_sec": 12.3,
+   "salient": {
+    "bus": 2,
+    "car": 1,
+    "cone": 2,
+    "constr_veh": 2
+   },
+   "in_image": {
+    "bus": 2,
+    "car": 8,
+    "cone": 6,
+    "constr_veh": 2,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.stopped"
+    ],
+    "car": [
+     "vehicle.parked"
+    ],
+    "constr_veh": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0655",
+   "camera": "CAM_FRONT",
+   "sample_token": "ff007cb7b78443e6887401d694f0d369",
+   "t_sec": 14.3,
+   "salient": {
+    "bus": 2,
+    "cone": 6,
+    "constr_veh": 2
+   },
+   "in_image": {
+    "bus": 2,
+    "car": 7,
+    "cone": 6,
+    "constr_veh": 2,
+    "pedestrian": 2,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.stopped"
+    ],
+    "constr_veh": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0655",
+   "camera": "CAM_FRONT",
+   "sample_token": "521cde13efcc4f7cb5f93db99cce30f4",
+   "t_sec": 16.3,
+   "salient": {
+    "cone": 7,
+    "constr_veh": 1,
+    "truck": 1
+   },
+   "in_image": {
+    "car": 2,
+    "cone": 9,
+    "constr_veh": 1,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "constr_veh": [
+     "vehicle.parked"
+    ],
+    "truck": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0655",
+   "camera": "CAM_FRONT",
+   "sample_token": "ed1eee39e3dd4c30a3d932e3ceaa92c2",
+   "t_sec": 18.3,
+   "salient": {
+    "car": 1,
+    "cone": 2,
+    "truck": 1
+   },
+   "in_image": {
+    "car": 2,
+    "cone": 2,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ],
+    "truck": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0757",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "cd9964f8c3d34383b16e9c2997de1ed0",
+   "t_sec": 0.0,
+   "salient": {
+    "bus": 1,
+    "constr_veh": 1
+   },
+   "in_image": {
+    "bus": 1,
+    "constr_veh": 1
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.moving"
+    ],
+    "constr_veh": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0757",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "ebce5a3b3484446580028d6538e69a81",
+   "t_sec": 1.9,
+   "salient": {
+    "bus": 1,
+    "cone": 1,
+    "constr_veh": 1
+   },
+   "in_image": {
+    "bus": 1,
+    "cone": 1,
+    "constr_veh": 1
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.moving"
+    ],
+    "constr_veh": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0757",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "e122a34ec57c4edf8311b40c3f85f863",
+   "t_sec": 3.8,
+   "salient": {
+    "cone": 2
+   },
+   "in_image": {
+    "cone": 2
+   },
+   "salient_attributes": {}
+  },
+  {
+   "scene": "scene-0757",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "3d9b4a27209e4624b491f48144be21d6",
+   "t_sec": 5.8,
+   "salient": {
+    "car": 2
+   },
+   "in_image": {
+    "car": 2,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0757",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "8b6d496ed9d84469b75836ca1c56959f",
+   "t_sec": 7.8,
+   "salient": {
+    "bicycle": 1,
+    "car": 2,
+    "truck": 1
+   },
+   "in_image": {
+    "bicycle": 1,
+    "car": 2,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "bicycle": [
+     "cycle.with_rider"
+    ],
+    "car": [
+     "vehicle.moving"
+    ],
+    "truck": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0757",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "73e2b7fb98ef41aface277a968d65941",
+   "t_sec": 9.8,
+   "salient": {
+    "pedestrian": 1,
+    "truck": 1
+   },
+   "in_image": {
+    "bicycle": 1,
+    "car": 1,
+    "pedestrian": 2,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "pedestrian": [
+     "pedestrian.moving"
+    ],
+    "truck": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0757",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "c15f8261acfd4013a735798770fad71a",
+   "t_sec": 12.3,
+   "salient": {
+    "car": 2,
+    "pedestrian": 2
+   },
+   "in_image": {
+    "car": 2,
+    "pedestrian": 2
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0757",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "9ecb1b79dbe140ca860efc4adebe854b",
+   "t_sec": 14.3,
+   "salient": {
+    "car": 3,
+    "pedestrian": 2
+   },
+   "in_image": {
+    "car": 3,
+    "pedestrian": 2
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0757",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "73ccc9c10a3547849b8ff130d50bac98",
+   "t_sec": 16.3,
+   "salient": {
+    "car": 3,
+    "pedestrian": 2
+   },
+   "in_image": {
+    "car": 3,
+    "pedestrian": 2
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0757",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "ca0a3858c31e4281866e2b2a7f7c0db0",
+   "t_sec": 18.3,
+   "salient": {
+    "car": 1,
+    "truck": 1
+   },
+   "in_image": {
+    "car": 2,
+    "pedestrian": 2,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ],
+    "truck": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0796",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "c1676a2feac74eee8aa38ca3901787d6",
+   "t_sec": 0.0,
+   "salient": {
+    "bus": 1,
+    "car": 2
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 2
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.moving"
+    ],
+    "car": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0796",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "092051710b7b4d9294e98dcb3f0f7be1",
+   "t_sec": 2.1,
+   "salient": {
+    "truck": 1
+   },
+   "in_image": {
+    "car": 1,
+    "pedestrian": 1,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "truck": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0796",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "fe2a163b8948451b95fa48e21e1988ce",
+   "t_sec": 4.1,
+   "salient": {
+    "car": 1
+   },
+   "in_image": {
+    "car": 2,
+    "pedestrian": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0796",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "7fd597745c26471ab336b3dd41a5f6dc",
+   "t_sec": 6.1,
+   "salient": {
+    "car": 1,
+    "pedestrian": 1
+   },
+   "in_image": {
+    "car": 2,
+    "pedestrian": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0796",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "639a4120779f44bb9cf41be3e8612e36",
+   "t_sec": 8.1,
+   "salient": {
+    "car": 1
+   },
+   "in_image": {
+    "car": 2
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.stopped"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0796",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "4ee219c4638949de9d994bc792fd0a69",
+   "t_sec": 10.1,
+   "salient": {
+    "car": 1
+   },
+   "in_image": {
+    "car": 2
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0796",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "7df1288fed8a403b8e7a35112b392d7c",
+   "t_sec": 12.1,
+   "salient": {
+    "car": 4
+   },
+   "in_image": {
+    "car": 6
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0796",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "59b32981037042eda1fed3c1026fbaba",
+   "t_sec": 14.1,
+   "salient": {},
+   "in_image": {},
+   "salient_attributes": {}
+  },
+  {
+   "scene": "scene-0796",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "b422bd971acf483592e367c2c5057a60",
+   "t_sec": 16.1,
+   "salient": {
+    "truck": 1
+   },
+   "in_image": {
+    "truck": 1
+   },
+   "salient_attributes": {
+    "truck": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0796",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "9966278ad296494598a9e5fba07926e0",
+   "t_sec": 18.1,
+   "salient": {
+    "car": 1
+   },
+   "in_image": {
+    "car": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0916",
+   "camera": "CAM_FRONT_LEFT",
+   "sample_token": "b5989651183643369174912bc5641d3b",
+   "t_sec": 0.0,
+   "salient": {
+    "bicycle": 2,
+    "pedestrian": 1
+   },
+   "in_image": {
+    "bicycle": 2,
+    "pedestrian": 1
+   },
+   "salient_attributes": {
+    "bicycle": [
+     "cycle.without_rider"
+    ],
+    "pedestrian": [
+     "pedestrian.standing"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0916",
+   "camera": "CAM_FRONT_LEFT",
+   "sample_token": "ac8b4d49731d43289579f014cb7c97ef",
+   "t_sec": 1.9,
+   "salient": {
+    "pedestrian": 3
+   },
+   "in_image": {
+    "pedestrian": 3
+   },
+   "salient_attributes": {
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0916",
+   "camera": "CAM_FRONT_LEFT",
+   "sample_token": "5b7cb170eee6468aa1fdbd3abcf63c5a",
+   "t_sec": 3.9,
+   "salient": {
+    "pedestrian": 15
+   },
+   "in_image": {
+    "pedestrian": 16
+   },
+   "salient_attributes": {
+    "pedestrian": [
+     "pedestrian.moving",
+     "pedestrian.sitting_lying_down",
+     "pedestrian.standing"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0916",
+   "camera": "CAM_FRONT_LEFT",
+   "sample_token": "372725a4b00e49c78d6d0b1c4a38b6e0",
+   "t_sec": 5.9,
+   "salient": {
+    "motorcycle": 4,
+    "pedestrian": 3
+   },
+   "in_image": {
+    "motorcycle": 7,
+    "pedestrian": 4
+   },
+   "salient_attributes": {
+    "motorcycle": [
+     "cycle.without_rider"
+    ],
+    "pedestrian": [
+     "pedestrian.moving",
+     "pedestrian.standing"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0916",
+   "camera": "CAM_FRONT_LEFT",
+   "sample_token": "a19a80c905674faab7203a3a4e0f5246",
+   "t_sec": 7.9,
+   "salient": {
+    "car": 1,
+    "motorcycle": 1
+   },
+   "in_image": {
+    "car": 1,
+    "motorcycle": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.parked"
+    ],
+    "motorcycle": [
+     "cycle.without_rider"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0916",
+   "camera": "CAM_FRONT_LEFT",
+   "sample_token": "6ff9723a60bf4e14b328b3b19f04dc32",
+   "t_sec": 9.9,
+   "salient": {
+    "car": 3
+   },
+   "in_image": {
+    "car": 3
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0916",
+   "camera": "CAM_FRONT_LEFT",
+   "sample_token": "44237858a539457da65822bfcf58c414",
+   "t_sec": 12.4,
+   "salient": {
+    "car": 2,
+    "truck": 1
+   },
+   "in_image": {
+    "car": 2,
+    "truck": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.parked"
+    ],
+    "truck": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0916",
+   "camera": "CAM_FRONT_LEFT",
+   "sample_token": "e00dc15130dc44e796687baadd076ae4",
+   "t_sec": 14.4,
+   "salient": {
+    "truck": 1
+   },
+   "in_image": {
+    "truck": 1
+   },
+   "salient_attributes": {
+    "truck": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0916",
+   "camera": "CAM_FRONT_LEFT",
+   "sample_token": "841dd6709e9b4d7c9d6bf888f1fe6d7e",
+   "t_sec": 16.4,
+   "salient": {
+    "car": 1
+   },
+   "in_image": {
+    "car": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.parked"
+    ]
+   }
+  },
+  {
+   "scene": "scene-0916",
+   "camera": "CAM_FRONT_LEFT",
+   "sample_token": "cb4e6195faad467094fbd4d0a9e960e9",
+   "t_sec": 18.4,
+   "salient": {},
+   "in_image": {},
+   "salient_attributes": {}
+  },
+  {
+   "scene": "scene-1077",
+   "camera": "CAM_FRONT",
+   "sample_token": "5998b71b64c146769bde1d5430741381",
+   "t_sec": 0.0,
+   "salient": {
+    "car": 4
+   },
+   "in_image": {
+    "car": 5
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1077",
+   "camera": "CAM_FRONT",
+   "sample_token": "a63038dfb41843eb8a14485d90c2fa35",
+   "t_sec": 2.0,
+   "salient": {
+    "car": 5
+   },
+   "in_image": {
+    "car": 9
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1077",
+   "camera": "CAM_FRONT",
+   "sample_token": "1ddf7a48af3d43be8763f154974f09ce",
+   "t_sec": 4.0,
+   "salient": {
+    "car": 4
+   },
+   "in_image": {
+    "car": 11
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1077",
+   "camera": "CAM_FRONT",
+   "sample_token": "385d542a35384181bc1e69cfd2df0664",
+   "t_sec": 6.0,
+   "salient": {
+    "car": 4
+   },
+   "in_image": {
+    "car": 9
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1077",
+   "camera": "CAM_FRONT",
+   "sample_token": "2e96e4ef43624c3d9ae8fd5526444fa8",
+   "t_sec": 8.0,
+   "salient": {
+    "car": 3
+   },
+   "in_image": {
+    "barrier": 1,
+    "bus": 1,
+    "car": 6
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1077",
+   "camera": "CAM_FRONT",
+   "sample_token": "083240c8c70b44e4ac6fc7f267b1518f",
+   "t_sec": 10.0,
+   "salient": {
+    "barrier": 1,
+    "car": 3
+   },
+   "in_image": {
+    "barrier": 2,
+    "bus": 1,
+    "car": 7,
+    "motorcycle": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1077",
+   "camera": "CAM_FRONT",
+   "sample_token": "7ca3502caf394d6d9c0a80b822b3ff48",
+   "t_sec": 12.5,
+   "salient": {
+    "car": 2
+   },
+   "in_image": {
+    "car": 7
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1077",
+   "camera": "CAM_FRONT",
+   "sample_token": "e10f8dcb73e646af840d9955a70a63d5",
+   "t_sec": 14.4,
+   "salient": {
+    "barrier": 2,
+    "car": 3
+   },
+   "in_image": {
+    "barrier": 8,
+    "car": 8
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1077",
+   "camera": "CAM_FRONT",
+   "sample_token": "1923316323b44b86b3389178fb026db6",
+   "t_sec": 16.5,
+   "salient": {
+    "barrier": 1,
+    "car": 3
+   },
+   "in_image": {
+    "barrier": 3,
+    "car": 4,
+    "constr_veh": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1077",
+   "camera": "CAM_FRONT",
+   "sample_token": "a401b5ee030547ab8678a563f13b4731",
+   "t_sec": 18.5,
+   "salient": {
+    "car": 1,
+    "constr_veh": 1
+   },
+   "in_image": {
+    "car": 5,
+    "constr_veh": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ],
+    "constr_veh": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1094",
+   "camera": "CAM_FRONT",
+   "sample_token": "e6b0b282aa174a978272dc2d0a89d560",
+   "t_sec": 0.0,
+   "salient": {
+    "car": 3,
+    "pedestrian": 5
+   },
+   "in_image": {
+    "bicycle": 1,
+    "car": 6,
+    "pedestrian": 8
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ],
+    "pedestrian": [
+     "cycle.with_rider",
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1094",
+   "camera": "CAM_FRONT",
+   "sample_token": "1e0d1b76ea134c7db0592c4510f5e737",
+   "t_sec": 2.0,
+   "salient": {
+    "bicycle": 1,
+    "car": 5,
+    "pedestrian": 8
+   },
+   "in_image": {
+    "bicycle": 1,
+    "car": 7,
+    "pedestrian": 12
+   },
+   "salient_attributes": {
+    "bicycle": [
+     "cycle.without_rider"
+    ],
+    "car": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ],
+    "pedestrian": [
+     "cycle.with_rider",
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1094",
+   "camera": "CAM_FRONT",
+   "sample_token": "07c29094cb6144aa889c16c52f762d79",
+   "t_sec": 4.0,
+   "salient": {
+    "bicycle": 1,
+    "car": 3,
+    "pedestrian": 9
+   },
+   "in_image": {
+    "bicycle": 1,
+    "car": 5,
+    "pedestrian": 11
+   },
+   "salient_attributes": {
+    "bicycle": [
+     "cycle.without_rider"
+    ],
+    "car": [
+     "vehicle.moving",
+     "vehicle.parked",
+     "vehicle.stopped"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1094",
+   "camera": "CAM_FRONT",
+   "sample_token": "0915646e387b484785ae2b847ffdee2f",
+   "t_sec": 6.0,
+   "salient": {
+    "car": 6,
+    "pedestrian": 3
+   },
+   "in_image": {
+    "car": 9,
+    "pedestrian": 6
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.parked",
+     "vehicle.stopped"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1094",
+   "camera": "CAM_FRONT",
+   "sample_token": "07175443e8444b8c8c4802fd004e33c1",
+   "t_sec": 8.0,
+   "salient": {
+    "car": 5,
+    "pedestrian": 1
+   },
+   "in_image": {
+    "car": 8,
+    "pedestrian": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1094",
+   "camera": "CAM_FRONT",
+   "sample_token": "0e837c21890a4515874247ceb3dbf5c3",
+   "t_sec": 10.0,
+   "salient": {
+    "car": 3,
+    "pedestrian": 2
+   },
+   "in_image": {
+    "car": 6,
+    "motorcycle": 1,
+    "pedestrian": 3
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1094",
+   "camera": "CAM_FRONT",
+   "sample_token": "a84f43c4ef52461d940a6c7d0768b86f",
+   "t_sec": 12.0,
+   "salient": {
+    "car": 1,
+    "pedestrian": 3
+   },
+   "in_image": {
+    "car": 3,
+    "pedestrian": 5
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ],
+    "pedestrian": [
+     "pedestrian.moving",
+     "pedestrian.standing"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1094",
+   "camera": "CAM_FRONT",
+   "sample_token": "49dfd2f2fef447cc9b8dec3e17c1c919",
+   "t_sec": 14.0,
+   "salient": {
+    "car": 3,
+    "pedestrian": 2
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 3,
+    "pedestrian": 4
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving",
+     "vehicle.parked"
+    ],
+    "pedestrian": [
+     "pedestrian.standing"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1094",
+   "camera": "CAM_FRONT",
+   "sample_token": "3f2ddc9476eb475b8c46f777f508cedb",
+   "t_sec": 16.0,
+   "salient": {
+    "bus": 1,
+    "car": 1
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 1,
+    "pedestrian": 1
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.moving"
+    ],
+    "car": [
+     "vehicle.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1094",
+   "camera": "CAM_FRONT",
+   "sample_token": "fe40762a54e1414da73de751877ad576",
+   "t_sec": 18.0,
+   "salient": {
+    "car": 1,
+    "motorcycle": 1
+   },
+   "in_image": {
+    "car": 2,
+    "motorcycle": 1
+   },
+   "salient_attributes": {
+    "car": [
+     "vehicle.moving"
+    ],
+    "motorcycle": [
+     "cycle.with_rider"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1100",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "a480496a5988410fbe3d8ed6c84da996",
+   "t_sec": 0.0,
+   "salient": {
+    "bus": 1,
+    "car": 2,
+    "pedestrian": 1
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 4,
+    "motorcycle": 1,
+    "pedestrian": 1
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.stopped"
+    ],
+    "car": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1100",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "c36e8482feb041de9f081e76396cf4fe",
+   "t_sec": 2.0,
+   "salient": {
+    "bus": 1,
+    "car": 2
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 5,
+    "motorcycle": 1,
+    "pedestrian": 1
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.stopped"
+    ],
+    "car": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1100",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "2c77ee386aa0444aaf27140fe6cc8364",
+   "t_sec": 4.0,
+   "salient": {
+    "bus": 1,
+    "car": 2,
+    "motorcycle": 1,
+    "pedestrian": 1
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 3,
+    "motorcycle": 1,
+    "pedestrian": 1
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.stopped"
+    ],
+    "car": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ],
+    "motorcycle": [
+     "cycle.with_rider"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1100",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "7147d8d1b51b428fb408f34799325111",
+   "t_sec": 5.9,
+   "salient": {
+    "bus": 1,
+    "car": 2,
+    "motorcycle": 1,
+    "pedestrian": 1
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 3,
+    "motorcycle": 1,
+    "pedestrian": 1
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.stopped"
+    ],
+    "car": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ],
+    "motorcycle": [
+     "cycle.with_rider"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1100",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "25a4a6aa9096458285cba35c950f2717",
+   "t_sec": 8.0,
+   "salient": {
+    "bus": 1,
+    "car": 2,
+    "motorcycle": 1,
+    "pedestrian": 1
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 4,
+    "motorcycle": 1,
+    "pedestrian": 1
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.stopped"
+    ],
+    "car": [
+     "vehicle.moving",
+     "vehicle.stopped"
+    ],
+    "motorcycle": [
+     "cycle.with_rider"
+    ],
+    "pedestrian": [
+     "pedestrian.moving"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1100",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "134ae8a8f5c340f9894a414fc0966af4",
+   "t_sec": 10.0,
+   "salient": {
+    "bus": 1,
+    "car": 2,
+    "motorcycle": 1
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 4,
+    "motorcycle": 1
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.stopped"
+    ],
+    "car": [
+     "vehicle.moving"
+    ],
+    "motorcycle": [
+     "cycle.with_rider"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1100",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "8e5512a630dc44c08d3e3f692b34f808",
+   "t_sec": 12.0,
+   "salient": {
+    "bus": 1,
+    "car": 2,
+    "pedestrian": 1
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 4,
+    "motorcycle": 1,
+    "pedestrian": 1
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.stopped"
+    ],
+    "car": [
+     "vehicle.moving"
+    ],
+    "pedestrian": [
+     "pedestrian.standing"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1100",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "93f4f8ac1145418cadcf14dfd2a9cf78",
+   "t_sec": 14.0,
+   "salient": {
+    "bus": 1,
+    "car": 2,
+    "motorcycle": 1,
+    "pedestrian": 1
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 4,
+    "motorcycle": 1,
+    "pedestrian": 1
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.stopped"
+    ],
+    "car": [
+     "vehicle.moving"
+    ],
+    "motorcycle": [
+     "cycle.with_rider"
+    ],
+    "pedestrian": [
+     "pedestrian.standing"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1100",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "9bd27a83e6ee47f9aa372bbe8a8573c8",
+   "t_sec": 16.0,
+   "salient": {
+    "bus": 1,
+    "car": 1,
+    "pedestrian": 2
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 4,
+    "motorcycle": 1,
+    "pedestrian": 2
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.stopped"
+    ],
+    "car": [
+     "vehicle.stopped"
+    ],
+    "pedestrian": [
+     "pedestrian.moving",
+     "pedestrian.standing"
+    ]
+   }
+  },
+  {
+   "scene": "scene-1100",
+   "camera": "CAM_FRONT_RIGHT",
+   "sample_token": "d7cb9aa06de1442d8e2a22d562045cb4",
+   "t_sec": 18.0,
+   "salient": {
+    "bus": 1,
+    "car": 1,
+    "pedestrian": 1
+   },
+   "in_image": {
+    "bus": 1,
+    "car": 3,
+    "motorcycle": 1,
+    "pedestrian": 2
+   },
+   "salient_attributes": {
+    "bus": [
+     "vehicle.stopped"
+    ],
+    "car": [
+     "vehicle.stopped"
+    ],
+    "pedestrian": [
+     "pedestrian.standing"
+    ]
+   }
+  }
+ ]
+}

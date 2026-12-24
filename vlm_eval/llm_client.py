@@ -75,7 +75,8 @@ def chat(cfg, model, prompt, images, path, schema=None):
     started = time.monotonic()
     reply = request(cfg, "POST", "/v1/chat/completions", json=body)
     total_s = time.monotonic() - started
-    answer = {"response": "", "finish_reason": None, "prompt_tokens": 0, "output_tokens": 0, "prompt_s": 0, "output_s": 0}
+    answer = {"response": "", "finish_reason": None, "prompt_tokens": 0, "output_tokens": 0, "prompt_s": 0,
+              "output_s": 0}
     if "exceed_context_size_error" not in reply.text:   # else the server refused a prompt that does not fit
         data = checked(reply)
         choice, timings = data["choices"][0], data["timings"]

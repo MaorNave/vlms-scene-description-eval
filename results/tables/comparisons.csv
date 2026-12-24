@@ -1,0 +1,36 @@
+first,second,metric,wins,losses,ties,chance,reading
+lfm2.5-vl-450m|frame_free,smolvlm2-500m|frame_free,chair_i,1,3,6,0.625000,no conclusion
+lfm2.5-vl-450m|frame_free,smolvlm2-500m|frame_free,chair_s,1,3,6,0.625000,no conclusion
+lfm2.5-vl-450m|frame_free,smolvlm2-500m|frame_free,salient_recall,8,0,2,0.007812,trend
+lfm2.5-vl-450m|frame_free,smolvlm2-500m|frame_free,pedestrian_recall,6,0,4,0.031250,no conclusion
+lfm2.5-vl-450m|frame_free,smolvlm2-500m|frame_free,image_dependence,6,0,4,0.031250,no conclusion
+lfm2.5-vl-450m|frame_free,smolvlm2-500m|frame_free,count_accuracy,3,6,1,0.507812,no conclusion
+lfm2.5-vl-450m|frame_free,smolvlm2-500m|frame_free,state_precision,4,2,4,0.687500,no conclusion
+lfm2.5-vl-450m|frame_free,smolvlm2-500m|frame_free,state_recall,6,1,3,0.125000,no conclusion
+lfm2.5-vl-450m|frame_json,smolvlm2-500m|frame_json,chair_i,10,0,0,0.001953,consistent
+lfm2.5-vl-450m|frame_json,smolvlm2-500m|frame_json,chair_s,1,1,8,1.000000,no conclusion
+lfm2.5-vl-450m|frame_json,smolvlm2-500m|frame_json,salient_recall,2,5,3,0.453125,no conclusion
+lfm2.5-vl-450m|frame_json,smolvlm2-500m|frame_json,pedestrian_recall,1,4,5,0.375000,no conclusion
+lfm2.5-vl-450m|frame_json,smolvlm2-500m|frame_json,image_dependence,7,1,2,0.070312,no conclusion
+lfm2.5-vl-450m|frame_json,smolvlm2-500m|frame_json,count_accuracy,8,1,1,0.039062,trend
+lfm2.5-vl-450m|frame_json,smolvlm2-500m|frame_json,state_precision,10,0,0,0.001953,consistent
+lfm2.5-vl-450m|frame_json,smolvlm2-500m|frame_json,state_recall,7,3,0,0.343750,no conclusion
+lfm2.5-vl-450m|frame_free,lfm2.5-vl-450m|frame_json,chair_i,10,0,0,0.001953,consistent
+lfm2.5-vl-450m|frame_free,lfm2.5-vl-450m|frame_json,chair_s,10,0,0,0.001953,consistent
+lfm2.5-vl-450m|frame_free,lfm2.5-vl-450m|frame_json,salient_recall,1,7,2,0.070312,no conclusion
+lfm2.5-vl-450m|frame_free,lfm2.5-vl-450m|frame_json,pedestrian_recall,1,2,7,1.000000,no conclusion
+lfm2.5-vl-450m|frame_free,lfm2.5-vl-450m|frame_json,image_dependence,7,0,3,0.015625,no conclusion
+lfm2.5-vl-450m|frame_free,lfm2.5-vl-450m|frame_json,count_accuracy,8,2,0,0.109375,trend
+lfm2.5-vl-450m|frame_free,lfm2.5-vl-450m|frame_json,state_precision,10,0,0,0.001953,consistent
+lfm2.5-vl-450m|frame_free,lfm2.5-vl-450m|frame_json,state_recall,3,6,1,0.507812,no conclusion
+smolvlm2-500m|frame_free,smolvlm2-500m|frame_json,chair_i,10,0,0,0.001953,consistent
+smolvlm2-500m|frame_free,smolvlm2-500m|frame_json,chair_s,10,0,0,0.001953,consistent
+smolvlm2-500m|frame_free,smolvlm2-500m|frame_json,salient_recall,0,10,0,0.001953,consistent
+smolvlm2-500m|frame_free,smolvlm2-500m|frame_json,pedestrian_recall,1,6,3,0.125000,no conclusion
+smolvlm2-500m|frame_free,smolvlm2-500m|frame_json,image_dependence,6,1,3,0.125000,no conclusion
+smolvlm2-500m|frame_free,smolvlm2-500m|frame_json,count_accuracy,8,2,0,0.109375,trend
+smolvlm2-500m|frame_free,smolvlm2-500m|frame_json,state_precision,9,1,0,0.021484,consistent
+smolvlm2-500m|frame_free,smolvlm2-500m|frame_json,state_recall,3,6,1,0.507812,no conclusion
+lfm2.5-vl-450m|clip,smolvlm2-500m|clip,similarity,5,5,0,1.000000,no conclusion
+lfm2.5-vl-450m|clip,smolvlm2-500m|clip,margin,3,7,0,0.343750,no conclusion
+lfm2.5-vl-450m|clip,smolvlm2-500m|clip,rank,1,3,6,0.625000,no conclusion

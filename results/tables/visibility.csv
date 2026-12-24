@@ -1,0 +1,16 @@
+system,group,pairs,named,recall
+blind|frame,easy,108,38,0.351852
+blind|frame,partly,11,4,0.363636
+blind|frame,hard,38,3,0.078947
+lfm2.5-vl-450m|frame_free,easy,108,80,0.740741
+lfm2.5-vl-450m|frame_free,partly,11,5,0.454545
+lfm2.5-vl-450m|frame_free,hard,38,4,0.105263
+lfm2.5-vl-450m|frame_json,easy,108,93,0.861111
+lfm2.5-vl-450m|frame_json,partly,11,9,0.818182
+lfm2.5-vl-450m|frame_json,hard,38,26,0.684211
+smolvlm2-500m|frame_free,easy,108,53,0.490741
+smolvlm2-500m|frame_free,partly,11,3,0.272727
+smolvlm2-500m|frame_free,hard,38,1,0.026316
+smolvlm2-500m|frame_json,easy,108,104,0.962963
+smolvlm2-500m|frame_json,partly,11,10,0.909091
+smolvlm2-500m|frame_json,hard,38,35,0.921053
